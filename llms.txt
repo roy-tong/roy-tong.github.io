@@ -1,10 +1,11 @@
 # Roy.Tong — Writing and Open-source Projects
 
-> Roy.Tong studies how emerging technology becomes real products, systems, and markets. He maintains three open-source products — Askovo (business research with evidence grades), Verovo (AI delivery and bill verification, formerly AgentMeasure), and Growovo (recurring growth operations) — and runs the Agent Capability Economy research campaign: how software is discovered, chosen, invoked, metered, and paid for when software consumers shift from humans to agents. This index covers his public writing, products, and open-source projects. Content is analysis unless a page links to primary evidence.
+> Roy.Tong studies how emerging technology becomes real products, systems, and markets. He builds OVO Lab, an open-source, agent-native product suite — Askovo (product research on real evidence), Growovo (authorized growth operations), Verovo (AI spend and value audits, formerly AgentMeasure), and Folovo (evidence-backed content production, early preview) — and runs the Agent Capability Economy research campaign: how software is discovered, chosen, invoked, metered, and paid for when software consumers shift from humans to agents. This index covers his public writing, products, and open-source projects. Content is analysis unless a page links to primary evidence.
 
 ## Start Here
 
 - [Home](https://roy-tong.github.io/): Concise introduction, recent writing, open-source projects, and contact.
+- [GitHub @roy-tong](https://github.com/roy-tong): Profile README, product repositories, and the machine-readable agent-tools catalog.
 - [Disclosure and Editorial Standards](https://roy-tong.github.io/disclosure/): Income sources, review red lines, date semantics (review date is when we tested, not the product's release date), the seven-element testing method, and AI-assistance notes. The preface to every review on this site.
 - [Content Index (JSON)](https://roy-tong.github.io/content-index.json): Machine-readable index of all posts with dates, tags, excerpts, and citation policy. Review-date semantics apply; products change after we test them.
 - [Research Material Library](https://roy-tong.github.io/knowledge/): Human entry point organized as research dossiers. Each dossier states its research question, current view, available materials, and missing evidence. Sources, dossiers, and public materials form the library; essays are optional downstream expressions.
@@ -67,6 +68,7 @@ Long-form topic hubs under the Research program. Each hub tracks current change,
 - [Growovo](https://github.com/roy-tong/Growovo): Give Growovo the product facts, audience and actions you authorize. It checks drafts, queues approved work and records receipts. An uncertain email send stops the batch for review. Track replies, activation and sales from their own records.
 - [Bilibili Video to Transcript](https://github.com/roy-tong/bilibili-transcript-pipeline): Local video-to-Markdown, SRT, and JSON pipeline with an offline first-success demo, Agent Skill, and CLI.
 - [Verovo](https://github.com/roy-tong/Verovo): Compare the billing rules, invoice, usage and delivery records for one period. Review charge differences, delivery against buyer criteria and gaps in coverage. Supplier self-attestation leaves buyer acceptance unproven. The signed report preserves the evidence for that revision.
+- [Folovo](https://github.com/roy-tong/Folovo): Turn research signals into evidence-backed topics, outlines and platform-ready drafts; early preview.
 - [Roy's AI Product Research Library](https://github.com/roy-tong/roy-tong.github.io/tree/main/skills/research-knowledge-base): Read-only Agent entry point for this public site.
 
 ## Current Release Sequence
@@ -82,7 +84,7 @@ Long-form topic hubs under the Research program. Each hub tracks current change,
 
 - [增长自动化先画渠道矩阵](https://roy-tong.github.io/notes/growth-channel-automation-matrix/): Separate research, content, authorization, execution and outcomes; assign system and human work by channel without treating drafts or send receipts as growth.
 - [从月度总账到续约判断：成功任务成本怎么算](https://roy-tong.github.io/notes/successful-task-cost/): Define buyer-accepted successful tasks, connect invoices to task and acceptance records, and calculate cost only where the evidence supports it.
-- [一个人，一个 Agent，三个产品](https://roy-tong.github.io/notes/one-person-one-agent-three-products/): The current positioning essay — one person runs three products (Askovo research, Verovo verification, Growovo growth) as three roles on one loop: the agent advises, the product kernels execute, the author holds the gate.
+- [一个人，一个 Agent，三个产品](https://roy-tong.github.io/notes/one-person-one-agent-three-products/): A 2026 positioning essay — one person runs three products (Askovo research, Verovo verification, Growovo growth) as three roles on one loop: the agent advises, the product kernels execute, the author holds the gate.
 - [One Person, One AI Agent, Three Products (EN)](https://roy-tong.github.io/en/notes/one-person-one-agent-three-products/): English edition of the positioning essay.
 - [Askovo vs. Your Current Research Stack (EN)](https://roy-tong.github.io/en/notes/askovo-vs-your-research-stack/): Row-by-row comparison of what ChatGPT deep research, Dovetail, manual projects, and Askovo each organize — and when Askovo is the wrong choice.
 - [Askovo 与现有研究工具对比（中文）](https://roy-tong.github.io/notes/askovo-vs-your-research-stack/): 对比 ChatGPT 深度研究、Dovetail、手工研究项目与 Askovo 各自组织什么，以及何时不该选 Askovo。
