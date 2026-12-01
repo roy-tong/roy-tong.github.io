@@ -1,308 +1,426 @@
 {
-  "zh": {
-    "headline": "你好，我是 Roy。",
-    "identity": "写下判断，也记录判断被证据改变的过程。",
-    "identity_line_1": "写下判断，",
-    "identity_line_2": "也记录它如何被证据改变。",
-    "home_title": "研究 AI 如何变成产品、系统与商业。",
-    "intro": "我写 AI、具身智能、产品与创业。关心技术能做什么，用户为什么需要，以及做成产品时的取舍。",
-    "reading_action": "阅读文章",
-    "about_action": "关于我",
-    "about_url": "/about/",
-    "context_label": "最新判断",
-    "latest_label": "最新判断",
-    "essays_title": "值得先读",
-    "essays_intro": "几篇代表文章。前两篇最好进入，后两篇是更长期的判断。",
-    "essays_more": "全部文章",
-    "essays_url": "/essays/",
-    "library_action": "研究资料与知识库",
-    "essays": [
-      {
-        "topic": "现在在做",
-        "title": "一个人，一个 Agent，三个产品",
-        "description": "Askovo 做研究、Verovo 做核验、Growovo 做增长：三个角色跑同一条闭环，纪律写进代码而不是靠自觉。",
-        "url": "/notes/one-person-one-agent-three-products/"
-      },
-      {
-        "topic": "具身智能",
-        "title": "摄影机器人正在爆发，但还没人回答：为什么相机一定要会走？",
-        "description": "四类产品在争夺四种不同需求；跟随感可能不需要移动底盘——至少在标准化场景里。",
-        "url": "/notes/camera-robots-why-must-walk/"
-      },
-      {
-        "topic": "市场研究",
-        "title": "我查了 13 家研究机构，还是找不到全球第 4 名运动相机品牌",
-        "description": "IDC 只给前三，同口径报告相差 3.3 倍——市场数字首先是口径问题。",
-        "url": "/notes/action-camera-no4-untraceable/"
-      },
-      {
-        "topic": "Agent",
-        "title": "当软件的消费者变成 Agent",
-        "description": "软件被发现、选择和使用的方式变了，计量也需要跟着改变。",
-        "url": "/notes/when-the-software-consumer-becomes-an-agent/"
-      },
-      {
-        "topic": "AI 产品",
-        "title": "AI Native 之后，产品的基本单位变了",
-        "description": "当意图、任务与结果成为核心，产品应该如何重新组织？",
-        "url": "/notes/ai-native-basic-unit/"
-      }
-    ],
-    "tracked_title": "正在跟踪的问题",
-    "tracked_intro": "每行是一句当前立场和它脚下的证据。立场会跟着证据更新，修订记录公开在知识库。",
-    "tracked_more": "知识库修订日志",
-    "tracked": [
-      {
-        "topic": "具身智能",
-        "stance": "家庭净价值＝省掉的劳动 − 新增的善后",
-        "meta": "自建语料 208,755 条",
-        "url": "/notes/home-robots-harder-richer/"
-      },
-      {
-        "topic": "影像设备",
-        "stance": "相机要会走，先回答哪些任务只有移动机位才能完成",
-        "meta": "四类产品 · 15 家厂商地图 · 13 家机构口径核查",
-        "url": "/notes/camera-robots-why-must-walk/"
-      },
-      {
-        "topic": "Agent 计量",
-        "stance": "每个 Agent 用量数字，都是自报的",
-        "meta": "110 个用量工具审计 · 23 处上游合并",
-        "url": "/notes/ai-usage-metering-audit-zh/"
-      },
-      {
-        "topic": "本地 AI",
-        "stance": "专用盒子要先证明，自己值得多占一个插座",
-        "meta": "自建语料 211,088 条，Reddit 占约 90%",
-        "url": "/notes/local-ai-box-task-economics/"
-      },
-      {
-        "topic": "需求研究",
-        "stance": "用户没有产品心智时，问卷测到的是想象",
-        "meta": "200,732 条原始记录 · BCI 90 条线索 → 63 条核心样本",
-        "url": "/notes/bci-demand-research-method/"
-      }
-    ],
-    "latest_title": "最近更新",
-    "latest_intro": "新的观察、研究和阶段性思考。",
-    "projects_title": "我做的小工具与项目",
-    "projects_intro": "有些问题写成文章，有些问题试着用工具解决。",
-    "projects_url": "/projects/",
-    "projects_more": "全部项目",
-    "project_action": "查看源码与用法",
-    "contact_title": "继续读，也欢迎交流。",
-    "contact_intro": "过去近十年，我在 AI、软件与智能硬件之间做产品，也经历过几次创业。这里留下我的观察、判断，以及判断被新证据改变的过程。",
-    "contact_action": "联系我",
-    "contact_url": "/support/",
-    "rss_action": "通过 RSS 订阅"
-  },
-  "en": {
-    "headline": "Hi, I’m Roy.",
-    "identity": "I write down judgments — and keep a public record of the ones new evidence changes.",
-    "identity_line_1": "Write down the judgment.",
-    "identity_line_2": "Keep the evidence that changes it.",
-    "home_title": "How AI becomes products, systems, and markets.",
-    "intro": "I write about AI, embodied intelligence, products, and building companies: what technology can do, why people need it, and the trade-offs involved in making it useful.",
-    "reading_action": "Read the essays",
-    "about_action": "About me",
-    "about_url": "/en/about/",
-    "context_label": "Latest judgment",
-    "latest_label": "Latest judgment",
-    "essays_title": "Worth reading first",
-    "essays_intro": "A few essays on the questions I keep coming back to.",
-    "essays_more": "All essays",
-    "essays_url": "/en/essays/",
-    "library_action": "Explore the research library",
-    "essays": [
-      {
-        "topic": "Now building",
-        "title": "One Person, One AI Agent, Three Products",
-        "description": "Askovo researches, Verovo verifies, Growovo grows: three roles on one loop, with the discipline written into code.",
-        "url": "/en/notes/one-person-one-agent-three-products/"
-      },
-      {
-        "topic": "Agents",
-        "title": "When the Software Consumer Becomes an Agent",
-        "description": "New ways of finding, choosing, and using software call for new ways of measuring it.",
-        "url": "/en/notes/when-the-software-consumer-becomes-an-agent/"
-      },
-      {
-        "topic": "AI products",
-        "title": "After AI-Native: The Basic Unit of a Product Has Changed",
-        "description": "How products change when intent, tasks, and outcomes become central.",
-        "url": "/en/notes/ai-native-basic-unit/"
-      },
-      {
-        "topic": "Embodied AI",
-        "title": "Robots Give People New Bodies",
-        "description": "Looking at robots through the abilities and reach they give people.",
-        "url": "/en/notes/robots-give-people-new-bodies/"
-      },
-      {
-        "topic": "Organizations",
-        "title": "From Positional to Organizational Legitimacy",
-        "description": "How an appointed manager earns trust and builds cooperation.",
-        "url": "/en/notes/appointed-manager-organizational-legitimacy/"
-      }
-    ],
-    "tracked_title": "Questions I’m tracking",
-    "tracked_intro": "Each line is a current stance and the evidence beneath it. Stances move with evidence, and the revisions are logged in the open knowledge base.",
-    "tracked_more": "Knowledge base revisions",
-    "tracked": [
-      {
-        "topic": "Agents",
-        "stance": "Every agent usage number is self-reported",
-        "meta": "AgentMeasure, open source, with public evidence cases",
-        "url": "/en/notes/every-agent-usage-number-is-self-reported/"
-      },
-      {
-        "topic": "Agent economy",
-        "stance": "Measurement is the missing infrastructure of the AI economy",
-        "meta": "Seats, installs, and pageviews are breaking",
-        "url": "/en/notes/when-the-software-consumer-becomes-an-agent/"
-      },
-      {
-        "topic": "Embodied AI",
-        "stance": "Beyond replacement rates: robots give people new bodies",
-        "meta": "Vision, presence, action, and physical reach",
-        "url": "/en/notes/robots-give-people-new-bodies/"
-      },
-      {
-        "topic": "Markets",
-        "stance": "Market entry is a learning sequence, not a march to the mainstream",
-        "meta": "Geek, professional, B2B, consumer as evidence environments",
-        "url": "/en/notes/market-roles-remove-uncertainty/"
-      }
-    ],
-    "latest_title": "Recent writing",
-    "latest_intro": "New observations, research, and working judgments.",
-    "projects_title": "Things I’m building",
-    "projects_intro": "Some questions become essays. Others become tools.",
-    "projects_url": "/en/projects/",
-    "projects_more": "All projects",
-    "project_action": "Code and usage",
-    "contact_title": "Keep reading. Stay in touch.",
-    "contact_intro": "For nearly a decade, I have built products across AI, software, and intelligent hardware, with several startup chapters along the way. This blog records my observations and how new evidence changes my mind.",
-    "contact_action": "Contact me",
-    "contact_url": "/en/support/",
-    "rss_action": "Subscribe via RSS"
-  },
-  "projects": [
+ "zh": {
+  "headline": "你好，我是 Roy。",
+  "identity": "写下判断，也记录判断被证据改变的过程。",
+  "identity_line_1": "写下判断，",
+  "identity_line_2": "也记录它如何被证据改变。",
+  "home_title": "研究 AI 如何变成<br>产品、系统与商业。",
+  "intro": "我写 AI、具身智能、产品与创业。关心技术能做什么，用户为什么需要，以及做成产品时的取舍。",
+  "reading_action": "阅读文章",
+  "about_action": "关于我",
+  "about_url": "/about/",
+  "context_label": "最新判断",
+  "latest_label": "最新判断",
+  "essays_title": "值得先读",
+  "essays_intro": "几篇代表文章。前两篇最好进入，后两篇是更长期的判断。",
+  "essays_more": "全部文章",
+  "essays_url": "/essays/",
+  "library_action": "研究资料与知识库",
+  "essays": [
+   {
+    "topic": "现在在做",
+    "title": "一个人，一个 Agent，三个产品",
+    "description": "Askovo 做研究、Verovo 做核验、Growovo 做增长：三个角色跑同一条闭环，纪律写进代码而不是靠自觉。",
+    "url": "/notes/one-person-one-agent-three-products/"
+   },
+   {
+    "topic": "具身智能",
+    "title": "摄影机器人正在爆发，但还没人回答：为什么相机一定要会走？",
+    "description": "四类产品在争夺四种不同需求；跟随感可能不需要移动底盘——至少在标准化场景里。",
+    "url": "/notes/camera-robots-why-must-walk/"
+   },
+   {
+    "topic": "市场研究",
+    "title": "我查了 13 家研究机构，还是找不到全球第 4 名运动相机品牌",
+    "description": "IDC 只给前三，同口径报告相差 3.3 倍——市场数字首先是口径问题。",
+    "url": "/notes/action-camera-no4-untraceable/"
+   },
+   {
+    "topic": "Agent",
+    "title": "当软件的消费者变成 Agent",
+    "description": "软件被发现、选择和使用的方式变了，计量也需要跟着改变。",
+    "url": "/notes/when-the-software-consumer-becomes-an-agent/"
+   },
+   {
+    "topic": "AI 产品",
+    "title": "AI Native 之后，产品的基本单位变了",
+    "description": "当意图、任务与结果成为核心，产品应该如何重新组织？",
+    "url": "/notes/ai-native-basic-unit/"
+   }
+  ],
+  "tracked_title": "正在跟踪的问题",
+  "tracked_intro": "每行是一句当前立场和它脚下的证据。立场会跟着证据更新，修订记录公开在知识库。",
+  "tracked_more": "知识库修订日志",
+  "tracked": [
+   {
+    "topic": "具身智能",
+    "stance": "家庭净价值＝省掉的劳动 − 新增的善后",
+    "meta": "自建语料 208,755 条",
+    "url": "/notes/home-robots-harder-richer/"
+   },
+   {
+    "topic": "影像设备",
+    "stance": "相机要会走，先回答哪些任务只有移动机位才能完成",
+    "meta": "四类产品 · 15 家厂商地图 · 13 家机构口径核查",
+    "url": "/notes/camera-robots-why-must-walk/"
+   },
+   {
+    "topic": "Agent 计量",
+    "stance": "每个 Agent 用量数字，都是自报的",
+    "meta": "110 个用量工具审计 · 23 处上游合并",
+    "url": "/notes/ai-usage-metering-audit-zh/"
+   },
+   {
+    "topic": "本地 AI",
+    "stance": "专用盒子要先证明，自己值得多占一个插座",
+    "meta": "自建语料 211,088 条，Reddit 占约 90%",
+    "url": "/notes/local-ai-box-task-economics/"
+   },
+   {
+    "topic": "需求研究",
+    "stance": "用户没有产品心智时，问卷测到的是想象",
+    "meta": "200,732 条原始记录 · BCI 90 条线索 → 63 条核心样本",
+    "url": "/notes/bci-demand-research-method/"
+   }
+  ],
+  "latest_title": "最近更新",
+  "latest_intro": "新的观察、研究和阶段性思考。",
+  "projects_title": "我做的小工具与项目",
+  "projects_intro": "有些问题写成文章，有些问题试着用工具解决。",
+  "projects_url": "/projects/",
+  "projects_more": "全部项目",
+  "project_action": "查看源码与用法",
+  "contact_title": "继续读，也欢迎交流。",
+  "contact_intro": "过去近十年，我在 AI、软件与智能硬件之间做产品，也经历过几次创业。这里留下我的观察、判断，以及判断被新证据改变的过程。",
+  "contact_action": "联系我",
+  "contact_url": "/support/",
+  "rss_action": "通过 RSS 订阅",
+  "terminal": {
+   "title": "roy@ovo — zsh",
+   "prompt": "roy@ovo:~$",
+   "whoami": "Roy Tong — 产品研究者 / 构建者",
+   "lines": [
     {
-      "id": "askovo",
-      "name": "Askovo",
-      "url": "https://roy-tong.github.io/Askovo/",
-      "role": {
-        "zh": "自主业务研究与证据验证",
-        "en": "Autonomous business research & evidence validation"
-      },
-      "description": {
-        "zh": "把一个待定的产品选择和已有材料交给 Askovo。逐条查看支持依据、反例和来源，再由负责人决定做、缓做或放弃。缺少合格证据时，Askovo 会列出需要补的材料；补齐后可以复审同一个决定。",
-        "en": "Bring one product decision and the material behind it. Review the sources and counterexamples with the person who owns the decision. If the evidence falls short, Askovo lists what to collect. Reopen the same decision when new evidence arrives."
-      },
-      "links": [
-        {
-          "url": "https://github.com/roy-tong/askovo",
-          "label": {
-            "zh": "代码仓库",
-            "en": "Code"
-          }
-        }
-      ]
+     "key": "Askovo",
+     "value": "证据 -> 决策"
     },
     {
-      "id": "verovo",
-      "name": "Verovo",
-      "url": "https://roy-tong.github.io/Verovo/",
-      "role": {
-        "zh": "AI 服务账单审计与单任务经济性",
-        "en": "AI charge assurance & task economics"
-      },
-      "description": {
-        "zh": "把合同计费规则、账单、用量和交付记录放在一起，分别查看费用差异、交付是否达标和材料覆盖范围。供应商自认的交付仍需买方证据。签核后的报告绑定当时的记录，后补材料进入新修订。",
-        "en": "Compare the billing rules, invoice, usage and delivery records for one period. Review charge differences, delivery against buyer criteria and gaps in coverage. Supplier self-attestation leaves buyer acceptance unproven. The signed report preserves the evidence for that revision."
-      },
-      "links": [
-        {
-          "url": "https://github.com/roy-tong/verovo",
-          "label": {
-            "zh": "代码仓库",
-            "en": "Code"
-          }
-        }
-      ],
-      "evidence": {
-        "zh": "前身 AgentMeasure 的 token 计数修复已被 OpenLIT 合并；该修复不等于当前检查包已支持 token 检查。",
-        "en": "A token-accounting fix from its predecessor AgentMeasure was merged into OpenLIT. Token checks are not yet supported by the current check pack."
-      }
+     "key": "Growovo",
+     "value": "授权 -> 执行"
     },
     {
-      "id": "growovo",
-      "name": "Growovo",
-      "url": "https://roy-tong.github.io/Growovo/",
-      "role": {
-        "zh": "可核验的 Agent 运营操作员",
-        "en": "Verified agent operations operator"
-      },
-      "description": {
-        "zh": "给 Growovo 产品事实、目标受众和允许执行的动作。它检查待发内容，把已授权的动作排入队列，并记录执行回执。邮件发送结果不明时会停下等人核对。回复、激活和成交分别看实际记录。",
-        "en": "Give Growovo the product facts, audience and actions you authorize. It checks drafts, queues approved work and records receipts. An uncertain email send stops the batch for review. Track replies, activation and sales from their own records."
-      },
-      "links": [
-        {
-          "url": "https://github.com/roy-tong/Growovo",
-          "label": {
-            "zh": "代码仓库",
-            "en": "Code"
-          }
-        }
-      ]
+     "key": "Verovo",
+     "value": "支出 -> 已验收结果"
     },
     {
-      "id": "iread",
-      "name": "iRead Research Monitor",
-      "url": "https://github.com/roy-tong/iRead",
-      "role": {
-        "zh": "持续阅读与信源追踪",
-        "en": "Ongoing reading and source discovery"
-      },
-      "description": {
-        "zh": "把一个研究领域整理成信源组合，持续收集内容，生成保留来源与证据边界的日报、周报和月报。",
-        "en": "Turn a research domain into a source collection and recurring daily, weekly, and monthly digests with sources and evidence boundaries."
-      },
-      "links": []
-    },
-    {
-      "id": "transcript",
-      "name": "Bilibili Video to Transcript",
-      "url": "https://github.com/roy-tong/bilibili-transcript-pipeline",
-      "role": {
-        "zh": "视频研究工具",
-        "en": "Video research tool"
-      },
-      "description": {
-        "zh": "将公开视频转换为带时间戳的 Markdown、SRT 字幕与结构化 JSON，方便检索和后续研究。",
-        "en": "Convert public videos into timestamped Markdown, SRT subtitles, and structured JSON for searchable research."
-      },
-      "links": []
-    },
-    {
-      "id": "library",
-      "name": "Roy’s AI Product Research Library",
-      "url": "https://roy-tong.github.io/knowledge/",
-      "role": {
-        "zh": "公开知识库",
-        "en": "Public research library"
-      },
-      "description": {
-        "zh": "按研究问题组织文章、资料与来源；提供公开全文、资料索引和面向 Agent 的只读入口。",
-        "en": "Essays, materials, and sources organized around research questions, with public full text, material indexes, and read-only access for agents."
-      },
-      "links": [],
-      "action": {
-        "zh": "浏览知识库",
-        "en": "Browse the library"
-      }
+     "key": "Folovo",
+     "value": "信号 -> folio"
     }
+   ],
+   "status_line": "4 products · 3 surfaces · open source"
+  },
+  "now": [
+   {
+    "label": "BUILDING",
+    "text": "OVO Lab：四个开源、Agent 原生的产品"
+   },
+   {
+    "label": "RESEARCHING",
+    "text": "Agent 经济、具身智能与产品证据"
+   },
+   {
+    "label": "WRITING",
+    "text": "把判断、反例和修订记录一起写下来"
+   }
   ]
+ },
+ "en": {
+  "headline": "Hi, I’m Roy.",
+  "identity": "I write down judgments — and keep a public record of the ones new evidence changes.",
+  "identity_line_1": "Write down the judgment.",
+  "identity_line_2": "Keep the evidence that changes it.",
+  "home_title": "How AI becomes products, systems, and markets.",
+  "intro": "I write about AI, embodied intelligence, products, and building companies: what technology can do, why people need it, and the trade-offs involved in making it useful.",
+  "reading_action": "Read the essays",
+  "about_action": "About me",
+  "about_url": "/en/about/",
+  "context_label": "Latest judgment",
+  "latest_label": "Latest judgment",
+  "essays_title": "Worth reading first",
+  "essays_intro": "A few essays on the questions I keep coming back to.",
+  "essays_more": "All essays",
+  "essays_url": "/en/essays/",
+  "library_action": "Explore the research library",
+  "essays": [
+   {
+    "topic": "Now building",
+    "title": "One Person, One AI Agent, Three Products",
+    "description": "Askovo researches, Verovo verifies, Growovo grows: three roles on one loop, with the discipline written into code.",
+    "url": "/en/notes/one-person-one-agent-three-products/"
+   },
+   {
+    "topic": "Agents",
+    "title": "When the Software Consumer Becomes an Agent",
+    "description": "New ways of finding, choosing, and using software call for new ways of measuring it.",
+    "url": "/en/notes/when-the-software-consumer-becomes-an-agent/"
+   },
+   {
+    "topic": "AI products",
+    "title": "After AI-Native: The Basic Unit of a Product Has Changed",
+    "description": "How products change when intent, tasks, and outcomes become central.",
+    "url": "/en/notes/ai-native-basic-unit/"
+   },
+   {
+    "topic": "Embodied AI",
+    "title": "Robots Give People New Bodies",
+    "description": "Looking at robots through the abilities and reach they give people.",
+    "url": "/en/notes/robots-give-people-new-bodies/"
+   },
+   {
+    "topic": "Organizations",
+    "title": "From Positional to Organizational Legitimacy",
+    "description": "How an appointed manager earns trust and builds cooperation.",
+    "url": "/en/notes/appointed-manager-organizational-legitimacy/"
+   }
+  ],
+  "tracked_title": "Questions I’m tracking",
+  "tracked_intro": "Each line is a current stance and the evidence beneath it. Stances move with evidence, and the revisions are logged in the open knowledge base.",
+  "tracked_more": "Knowledge base revisions",
+  "tracked": [
+   {
+    "topic": "Agents",
+    "stance": "Every agent usage number is self-reported",
+    "meta": "AgentMeasure, open source, with public evidence cases",
+    "url": "/en/notes/every-agent-usage-number-is-self-reported/"
+   },
+   {
+    "topic": "Agent economy",
+    "stance": "Measurement is the missing infrastructure of the AI economy",
+    "meta": "Seats, installs, and pageviews are breaking",
+    "url": "/en/notes/when-the-software-consumer-becomes-an-agent/"
+   },
+   {
+    "topic": "Embodied AI",
+    "stance": "Beyond replacement rates: robots give people new bodies",
+    "meta": "Vision, presence, action, and physical reach",
+    "url": "/en/notes/robots-give-people-new-bodies/"
+   },
+   {
+    "topic": "Markets",
+    "stance": "Market entry is a learning sequence, not a march to the mainstream",
+    "meta": "Geek, professional, B2B, consumer as evidence environments",
+    "url": "/en/notes/market-roles-remove-uncertainty/"
+   }
+  ],
+  "latest_title": "Recent writing",
+  "latest_intro": "New observations, research, and working judgments.",
+  "projects_title": "Things I’m building",
+  "projects_intro": "Some questions become essays. Others become tools.",
+  "projects_url": "/en/projects/",
+  "projects_more": "All projects",
+  "project_action": "Code and usage",
+  "contact_title": "Keep reading. Stay in touch.",
+  "contact_intro": "For nearly a decade, I have built products across AI, software, and intelligent hardware, with several startup chapters along the way. This blog records my observations and how new evidence changes my mind.",
+  "contact_action": "Contact me",
+  "contact_url": "/en/support/",
+  "rss_action": "Subscribe via RSS",
+  "terminal": {
+   "title": "roy@ovo — zsh",
+   "prompt": "roy@ovo:~$",
+   "whoami": "Roy Tong — product researcher / builder",
+   "lines": [
+    {
+     "key": "Askovo",
+     "value": "evidence -> decision"
+    },
+    {
+     "key": "Growovo",
+     "value": "authorization -> execution"
+    },
+    {
+     "key": "Verovo",
+     "value": "spend -> verified outcome"
+    },
+    {
+     "key": "Folovo",
+     "value": "signal -> folio"
+    }
+   ],
+   "status_line": "4 products · 3 surfaces · open source"
+  },
+  "now": [
+   {
+    "label": "BUILDING",
+    "text": "OVO Lab: four open-source, agent-native products"
+   },
+   {
+    "label": "RESEARCHING",
+    "text": "Agent economics, embodied intelligence, product evidence"
+   },
+   {
+    "label": "WRITING",
+    "text": "Judgments, counterexamples, and the revisions they cause"
+   }
+  ]
+ },
+ "projects": [
+  {
+   "id": "askovo",
+   "name": "Askovo",
+   "url": "https://roy-tong.github.io/ovo/askovo/",
+   "role": {
+    "zh": "自主业务研究与证据验证",
+    "en": "Autonomous business research & evidence validation"
+   },
+   "description": {
+    "zh": "把一个待定的产品选择和已有材料交给 Askovo。逐条查看支持依据、反例和来源，再由负责人决定做、缓做或放弃。缺少合格证据时，Askovo 会列出需要补的材料；补齐后可以复审同一个决定。",
+    "en": "Bring one product decision and the material behind it. Review the sources and counterexamples with the person who owns the decision. If the evidence falls short, Askovo lists what to collect. Reopen the same decision when new evidence arrives."
+   },
+   "links": [
+    {
+     "url": "https://github.com/roy-tong/askovo",
+     "label": {
+      "zh": "代码仓库",
+      "en": "Code"
+     }
+    }
+   ],
+   "url_en": "https://roy-tong.github.io/ovo/askovo/en.html",
+   "tag": {
+    "zh": "research",
+    "en": "research"
+   }
+  },
+  {
+   "id": "growovo",
+   "name": "Growovo",
+   "url": "https://roy-tong.github.io/ovo/growovo/",
+   "role": {
+    "zh": "可核验的 Agent 运营操作员",
+    "en": "Verified agent operations operator"
+   },
+   "description": {
+    "zh": "给 Growovo 产品事实、目标受众和允许执行的动作。它检查待发内容，把已授权的动作排入队列，并记录执行回执。邮件发送结果不明时会停下等人核对。回复、激活和成交分别看实际记录。",
+    "en": "Give Growovo the product facts, audience and actions you authorize. It checks drafts, queues approved work and records receipts. An uncertain email send stops the batch for review. Track replies, activation and sales from their own records."
+   },
+   "links": [
+    {
+     "url": "https://github.com/roy-tong/Growovo",
+     "label": {
+      "zh": "代码仓库",
+      "en": "Code"
+     }
+    }
+   ],
+   "url_en": "https://roy-tong.github.io/ovo/growovo/en.html",
+   "tag": {
+    "zh": "growth",
+    "en": "growth"
+   }
+  },
+  {
+   "id": "verovo",
+   "name": "Verovo",
+   "url": "https://roy-tong.github.io/ovo/verovo/",
+   "role": {
+    "zh": "AI 服务账单审计与单任务经济性",
+    "en": "AI charge assurance & task economics"
+   },
+   "description": {
+    "zh": "把合同计费规则、账单、用量和交付记录放在一起，分别查看费用差异、交付是否达标和材料覆盖范围。供应商自认的交付仍需买方证据。签核后的报告绑定当时的记录，后补材料进入新修订。",
+    "en": "Compare the billing rules, invoice, usage and delivery records for one period. Review charge differences, delivery against buyer criteria and gaps in coverage. Supplier self-attestation leaves buyer acceptance unproven. The signed report preserves the evidence for that revision."
+   },
+   "links": [
+    {
+     "url": "https://github.com/roy-tong/verovo",
+     "label": {
+      "zh": "代码仓库",
+      "en": "Code"
+     }
+    }
+   ],
+   "evidence": {
+    "zh": "前身 AgentMeasure 的 token 计数修复已被 OpenLIT 合并；该修复不等于当前检查包已支持 token 检查。",
+    "en": "A token-accounting fix from its predecessor AgentMeasure was merged into OpenLIT. Token checks are not yet supported by the current check pack."
+   },
+   "url_en": "https://roy-tong.github.io/ovo/verovo/en.html",
+   "tag": {
+    "zh": "audit",
+    "en": "audit"
+   }
+  },
+  {
+   "id": "folovo",
+   "name": "Folovo",
+   "url": "https://roy-tong.github.io/ovo/folovo/",
+   "url_en": "https://roy-tong.github.io/ovo/folovo/en.html",
+   "tag": {
+    "zh": "content",
+    "en": "content"
+   },
+   "role": {
+    "zh": "从信号到有证据的内容与文档",
+    "en": "Evidence-backed content production"
+   },
+   "description": {
+    "zh": "从文章、产品、公司、事件或半成品想法出发，先建证据账本，再给选题、大纲和平台成稿；同一账本可转成静态 HTML deck。",
+    "en": "Start from an article, product, company, event, or half-formed thought. Build an evidence ledger, then propose topics, outline, and platform-ready drafts; the same ledger can become a static HTML deck."
+   },
+   "links": [
+    {
+     "url": "https://github.com/roy-tong/Folovo",
+     "label": {
+      "zh": "代码仓库",
+      "en": "Code"
+     }
+    }
+   ]
+  },
+  {
+   "id": "iread",
+   "name": "iRead Research Monitor",
+   "url": "https://github.com/roy-tong/iRead",
+   "role": {
+    "zh": "持续阅读与信源追踪",
+    "en": "Ongoing reading and source discovery"
+   },
+   "description": {
+    "zh": "把一个研究领域整理成信源组合，持续收集内容，生成保留来源与证据边界的日报、周报和月报。",
+    "en": "Turn a research domain into a source collection and recurring daily, weekly, and monthly digests with sources and evidence boundaries."
+   },
+   "links": []
+  },
+  {
+   "id": "transcript",
+   "name": "Bilibili Video to Transcript",
+   "url": "https://github.com/roy-tong/bilibili-transcript-pipeline",
+   "role": {
+    "zh": "视频研究工具",
+    "en": "Video research tool"
+   },
+   "description": {
+    "zh": "将公开视频转换为带时间戳的 Markdown、SRT 字幕与结构化 JSON，方便检索和后续研究。",
+    "en": "Convert public videos into timestamped Markdown, SRT subtitles, and structured JSON for searchable research."
+   },
+   "links": []
+  },
+  {
+   "id": "library",
+   "name": "Roy’s AI Product Research Library",
+   "url": "https://roy-tong.github.io/knowledge/",
+   "role": {
+    "zh": "公开知识库",
+    "en": "Public research library"
+   },
+   "description": {
+    "zh": "按研究问题组织文章、资料与来源；提供公开全文、资料索引和面向 Agent 的只读入口。",
+    "en": "Essays, materials, and sources organized around research questions, with public full text, material indexes, and read-only access for agents."
+   },
+   "links": [],
+   "action": {
+    "zh": "浏览知识库",
+    "en": "Browse the library"
+   }
+  }
+ ]
 }

@@ -8,8 +8,9 @@
 {% endif %}
 {% assign post_count = lang_posts | size %}
 <div class="portfolio">
-  <section class="home-main shell" aria-labelledby="home-title">
-    <header class="home-person">
+  <section class="home-terminal-hero shell" aria-labelledby="home-title">
+    <div class="home-terminal-copy">
+      <p class="mono-label"><span class="signal-dot" aria-hidden="true"></span> roy@ovo · {% if include.language == 'en' %}research / systems / agents{% else %}研究 / 系统 / Agent{% endif %}</p>
       <p class="home-name">Roy.Tong</p>
       <h1 id="home-title">{{ copy.home_title }}</h1>
       <p class="home-identity">{{ copy.identity }}</p>
@@ -18,30 +19,87 @@
         <a class="button primary" href="#essays">{{ copy.reading_action }}</a>
         <a class="text-link" href="{{ copy.about_url | relative_url }}">{{ copy.about_action }}{% include portfolio-arrow.html %}</a>
       </div>
-      <p class="home-count">{% if include.language == 'en' %}{{ post_count }} essays, in Chinese and English{% else %}{{ post_count }} 篇文章，中英双语{% endif %}</p>
-    </header>
+      <p class="home-count mono">{% if include.language == 'en' %}{{ post_count }} essays, in Chinese and English{% else %}{{ post_count }} 篇文章，中英双语{% endif %}</p>
+    </div>
 
-    <div class="home-selected" id="essays">
-      <header class="home-section-heading">
-        <h2>{{ copy.essays_title }}</h2>
-        <a class="text-link" href="{{ copy.essays_url | relative_url }}">{{ copy.essays_more }}{% include portfolio-arrow.html %}</a>
-      </header>
-      <div class="home-selected-list">
-        {% for item in copy.essays limit: 3 %}
-          <a class="home-selected-item" href="{{ item.url | relative_url }}">
-            <span class="home-topic">{{ item.topic }}</span>
-            <h3>{{ item.title }}</h3>
-            {% if forloop.first %}<p>{{ item.description }}</p>{% endif %}
-            {% include portfolio-arrow.html %}
-          </a>
-        {% endfor %}
+    <aside class="terminal" aria-label="{% if include.language == 'en' %}Terminal summary{% else %}终端摘要{% endif %}">
+      <div class="terminal-bar">
+        <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="terminal-title mono">{{ copy.terminal.title }}</span>
       </div>
+      <pre class="terminal-body mono"><code><span class="t-prompt">{{ copy.terminal.prompt }}</span> whoami
+<span class="t-out">{{ copy.terminal.whoami }}</span>
+<span class="t-prompt">{{ copy.terminal.prompt }}</span> ovo status
+{% for line in copy.terminal.lines %}<span class="t-key">{{ line.key }}</span>  {{ line.value }}
+{% endfor %}<span class="t-prompt">{{ copy.terminal.prompt }}</span> <span class="t-cursor" aria-hidden="true">▌</span></code></pre>
+      <div class="terminal-foot mono">{{ copy.terminal.status_line }}</div>
+    </aside>
+  </section>
+
+  <section class="home-now shell" aria-labelledby="now-title">
+    <div class="home-section-heading">
+      <div>
+        <p class="mono-label">// now</p>
+        <h2 id="now-title">{% if include.language == 'en' %}Currently{% else %}当前进行{% endif %}</h2>
+      </div>
+      <p class="mono home-now-note">{% if include.language == 'en' %}updated 2026-12{% else %}更新于 2026-12{% endif %}</p>
+    </div>
+    <div class="now-grid">
+      {% for item in copy.now %}
+        <div class="now-item">
+          <span class="mono now-label">{{ item.label }}</span>
+          <p>{{ item.text }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="home-projects shell" id="projects" aria-labelledby="projects-title">
+    <header class="home-section-heading">
+      <div>
+        <p class="mono-label">// products</p>
+        <h2 id="projects-title">{{ copy.projects_title }}</h2>
+      </div>
+      <a class="text-link" href="{{ copy.projects_url | relative_url }}">{{ copy.projects_more }}{% include portfolio-arrow.html %}</a>
+    </header>
+    <div class="product-grid">
+      {% for project in site.data.portfolio.projects limit: 4 %}
+        <a class="product-card" href="{% if include.language == 'en' and project.url_en %}{{ project.url_en }}{% else %}{{ project.url }}{% endif %}">
+          <span class="product-top mono"><span class="product-index">0{{ forloop.index }}</span><span class="product-tag">{{ project.tag[include.language] | default: 'open source' }}</span></span>
+          <h3>{{ project.name }}</h3>
+          <p>{{ project.role[include.language] }}</p>
+          <span class="product-link mono">{{ copy.project_action }} <span aria-hidden="true">→</span></span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="home-selected shell" id="essays" aria-labelledby="essays-title">
+    <header class="home-section-heading">
+      <div>
+        <p class="mono-label">// writing</p>
+        <h2 id="essays-title">{{ copy.essays_title }}</h2>
+      </div>
+      <a class="text-link" href="{{ copy.essays_url | relative_url }}">{{ copy.essays_more }}{% include portfolio-arrow.html %}</a>
+    </header>
+    <div class="home-selected-list">
+      {% for item in copy.essays limit: 3 %}
+        <a class="home-selected-item" href="{{ item.url | relative_url }}">
+          <span class="home-topic mono"><span class="index">0{{ forloop.index }}</span> {{ item.topic }}</span>
+          <h3>{{ item.title }}</h3>
+          {% if forloop.first %}<p>{{ item.description }}</p>{% endif %}
+          {% include portfolio-arrow.html %}
+        </a>
+      {% endfor %}
     </div>
   </section>
 
   <section class="home-latest shell" aria-labelledby="latest-title">
     <header class="home-section-heading">
-      <h2 id="latest-title">{{ copy.latest_title }}</h2>
+      <div>
+        <p class="mono-label">// log</p>
+        <h2 id="latest-title">{{ copy.latest_title }}</h2>
+      </div>
       <a class="text-link" href="{% if include.language == 'en' %}{{ '/en/archive/' | relative_url }}{% else %}{{ '/archive/' | relative_url }}{% endif %}">{% if include.language == 'en' %}Full archive{% else %}全部归档{% endif %}{% include portfolio-arrow.html %}</a>
     </header>
     <div class="home-latest-list">
@@ -55,24 +113,11 @@
     </div>
   </section>
 
-  <section class="home-projects shell" id="projects" aria-labelledby="projects-title">
-    <header class="home-section-heading">
-      <h2 id="projects-title">{{ copy.projects_title }}</h2>
-      <a class="text-link" href="{{ copy.projects_url | relative_url }}">{{ copy.projects_more }}{% include portfolio-arrow.html %}</a>
-    </header>
-    <div class="home-project-list">
-      {% for project in site.data.portfolio.projects limit: 3 %}
-        <a class="home-project" href="{{ project.url }}">
-          <h3>{{ project.name }}</h3>
-          <p>{{ project.role[include.language] }}</p>
-          {% include portfolio-arrow.html %}
-        </a>
-      {% endfor %}
-    </div>
-  </section>
-
   <section class="home-contact shell" aria-label="{% if include.language == 'en' %}Research and contact{% else %}研究与联系{% endif %}">
-    <p><strong>{{ copy.contact_title }}</strong> {{ copy.contact_intro }}</p>
+    <div>
+      <p class="mono-label">// contact</p>
+      <p><strong>{{ copy.contact_title }}</strong> {{ copy.contact_intro }}</p>
+    </div>
     <div class="home-contact-links">
       <a class="text-link" href="{{ knowledge_url | relative_url }}">{{ copy.library_action }}{% include portfolio-arrow.html %}</a>
       <a class="text-link" href="{{ '/feed.xml' | relative_url }}">{{ copy.rss_action }}{% include portfolio-arrow.html %}</a>
