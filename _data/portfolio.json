@@ -18,34 +18,34 @@
   "library_action": "研究资料与知识库",
   "essays": [
    {
-    "topic": "账单实证",
+    "topic": "创业复盘",
+    "title": "我为什么停下 AI 应用创业，做出 OVO",
+    "description": "白板上的那句反问、去大疆看到的软硬件门槛，以及为什么不把研究、增长和核验塞进一个全能按钮。",
+    "url": "/notes/why-i-stopped-my-ai-app-to-build-ovo/"
+   },
+   {
+    "topic": "产品研究",
+    "title": "我开发了一个会拒绝我的研究工具",
+    "description": "给朋友看 40 页 AI 报告被问住后，怎么把「嘴上说的」和「手上做的」写进工具里。",
+    "url": "/notes/a-research-tool-that-says-no/"
+   },
+   {
+    "topic": "账单实测",
     "title": "一条消息记三遍钱：拆完 110 个 AI 计费工具后，我看到的账单翻车实录",
-    "description": "翻完 110 个开源计费工具的解析器后，35 个确认命中的工具反复踩进五类错误，单是重复消息行就能把用量算高 2×–5×。",
+    "description": "翻完 110 多个开源计费工具，35 个确认命中的工具反复踩进五类解析 bug，单是重复消息行就能把用量算高 2×–5×。",
     "url": "/notes/one-message-three-charges/"
    },
    {
-    "topic": "产业总纲",
-    "title": "从智能助手到专业服务：AI 时代的软件价值重构",
-    "description": "九天写六版 BP，同期 L3 真实外部交付验收是 0 个——叙事跑在交付前面时，我们给自己加了 L1–L4 验收门和叙事文档税。",
-    "url": "/notes/from-assistants-to-professional-services/"
+    "topic": "家庭机器人",
+    "title": "20 万条机器人讨论：热闹在发布会，麻烦在污水箱",
+    "description": "扫地机背后站着三个家庭角色，看机器人演示视频时被剪掉的中间那段，往往才是人每天要干的活。",
+    "url": "/notes/robots-hype-vs-dirty-water-tank/"
    },
    {
-    "topic": "需求案例",
-    "title": "从信息获取到产品决策：109,429 条评论如何改变一个硬件项目的研发顺序",
-    "description": "两年八个社区十万条去重评论里，软件品类提及只有 8 次、硬件超过 1,300 次；一手语料让研发顺序从专用硬件改道为先验证软件与导出。",
-    "url": "/notes/askovo-from-information-to-product-decisions/"
-   },
-   {
-    "topic": "负结果复盘",
-    "title": "当生产不再稀缺，增长为何成为新的瓶颈？——73 条推文、0 个新增 Star 的公开复盘",
-    "description": "10 小时 51 分钟发出 73+ 条推文和回复，换来 0 个新增 Star，却把平台静默吞帖和增长系统必须有「未定」态逼了出来。",
-    "url": "/notes/growovo-why-growth-is-the-bottleneck/"
-   },
-   {
-    "topic": "具身智能",
-    "title": "一疆落，万物生",
-    "description": "从 90 条线索收口到 63 家大疆系核心创业样本，看硬科技人才外溢如何长出下一批公司。",
-    "url": "/notes/dji-talent-whale-fall/"
+    "topic": "开源商业",
+    "title": "开源产品，凭什么收钱",
+    "description": "代码都在 GitHub 上了，为什么还要给你钱？聊清楚开源给什么、付费买什么、不卖什么。",
+    "url": "/notes/why-pay-for-open-source/"
    }
   ],
   "tracked_title": "正在跟踪的问题",

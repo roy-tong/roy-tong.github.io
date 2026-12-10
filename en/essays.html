@@ -3,23 +3,23 @@ layout: default
 lang: en
 title: Essays
 permalink: /en/essays/
-description: Roy Tong's field audits, systems engineering notes, and long-form essays on AI agent economics, embodied intelligence, hardware, and product research.
+description: Roy Tong's essays, source-code audits, and notes on AI agents, hardware, product research, and building in the open.
 lang_switch_url: /essays/
 ---
 
 <section class="page-intro shell">
-  <p class="eyebrow">WRITING · AUDITS, SYSTEMS &amp; ESSAYS</p>
-  <h1>Essays &amp; Field Audits</h1>
-  <p class="page-deck">Not news summaries. Source-code audits, product postmortems, code-level engineering notes, and judgments written to survive counterevidence.</p>
+  <p class="eyebrow">WRITING · BLOG &amp; NOTES</p>
+  <h1>Essays &amp; Notes</h1>
+  <p class="page-deck">No news recaps and no filler. Just real code audits, hardware notes, building lessons, and ideas I'm willing to revise when better evidence shows up.</p>
 </section>
 
 <section class="home-simple-section home-writing">
   <div class="shell">
     <a class="home-featured-article" href="{{ '/en/notes/five-token-accounting-bugs-110-trackers/' | relative_url }}">
-      <div class="home-featured-meta"><span>NEW · FIELD AUDIT</span></div>
+      <div class="home-featured-meta"><span>START HERE · AUDIT</span></div>
       <div class="home-featured-copy">
         <h3>Five Token-Accounting Bugs Across 110 Open-Source AI Cost Trackers</h3>
-        <p>Why self-reported AI usage drifts 2×–5× across 35 confirmed trackers — with merged upstream PRs, JSONL failure shapes, and a five-second self-check.</p>
+        <p>Why 35 real trackers overcount AI usage 2×–5× on duplicate JSONL rows — with merged upstream PRs and a five-second check you can run on your own logs.</p>
       </div>
       <span class="home-article-arrow" aria-hidden="true">↗</span>
     </a>
@@ -28,15 +28,15 @@ lang_switch_url: /essays/
 
 <section class="home-simple-section home-writing">
   <div class="shell">
-    <p class="eyebrow">OVO LAB ENGINEERING SERIES</p>
-    <h2>Code-level product engineering (6 notes)</h2>
-    <p class="page-deck">Six deep dives into research transactions, evidence type systems, recoverable execution, scheduler restraint, deterministic billing replay, and buyer control domains.</p>
+    <p class="eyebrow">ENGINEERING NOTES</p>
+    <h2>How the tools work under the hood (6 notes)</h2>
+    <p class="page-deck">Six code-level writeups on research transactions, evidence types, why "exactly once" breaks in real outreach, scheduler restraint, and billing replay.</p>
     <div class="archive-items">
       <article class="archive-item">
         <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
         <div>
           <h3><a href="{{ '/en/notes/01-askovo-a-research-database-needs-transactions/' | relative_url }}">Askovo: a research database needs transaction semantics</a></h3>
-          <p>Evidence graphs, immutable decision records, request-scoped snapshots, and a deterministic response to contradiction.</p>
+          <p>Evidence graphs, immutable decision records, request-scoped snapshots, and a clean way to revise a decision when counterevidence lands.</p>
         </div>
         <a class="post-arrow" href="{{ '/en/notes/01-askovo-a-research-database-needs-transactions/' | relative_url }}" aria-label="Read Askovo transaction semantics">↗</a>
       </article>
@@ -44,7 +44,7 @@ lang_switch_url: /essays/
         <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
         <div>
           <h3><a href="{{ '/en/notes/04-askovo-product-research-needs-a-type-system/' | relative_url }}">Askovo: product research needs a type system, not a confidence score</a></h3>
-          <p>Orthogonal evidence qualification, structural transaction checks, conclusion gates, and hash-bound research handoffs.</p>
+          <p>Why a fake 87% confidence score hides bad evidence, and how typed evidence gates stop weak claims early.</p>
         </div>
         <a class="post-arrow" href="{{ '/en/notes/04-askovo-product-research-needs-a-type-system/' | relative_url }}" aria-label="Read Askovo type system">↗</a>
       </article>
@@ -52,7 +52,7 @@ lang_switch_url: /essays/
         <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
         <div>
           <h3><a href="{{ '/en/notes/02-growovo-exactly-once-is-the-wrong-goal/' | relative_url }}">Growovo: exactly-once execution is the wrong goal</a></h3>
-          <p>Approval fingerprints, capability derivation, attempt leases, durable ingress, and independent readback for authorized execution.</p>
+          <p>Real channels time out and swallow posts silently. Approval fingerprints, leases, and independent readback beat chasing "exactly once."</p>
         </div>
         <a class="post-arrow" href="{{ '/en/notes/02-growovo-exactly-once-is-the-wrong-goal/' | relative_url }}" aria-label="Read Growovo execution">↗</a>
       </article>
@@ -60,7 +60,7 @@ lang_switch_url: /essays/
         <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
         <div>
           <h3><a href="{{ '/en/notes/05-growovo-a-scheduler-that-knows-when-not-to-send/' | relative_url }}">Growovo: a scheduler that knows when not to send</a></h3>
-          <p>Eligibility filters, stable action identity, UTC budgets, stale-draft pruning, adaptive ordering, and channel recovery.</p>
+          <p>Knowing when to stay quiet matters more than hitting a daily quota.</p>
         </div>
         <a class="post-arrow" href="{{ '/en/notes/05-growovo-a-scheduler-that-knows-when-not-to-send/' | relative_url }}" aria-label="Read Growovo scheduler">↗</a>
       </article>
@@ -68,7 +68,7 @@ lang_switch_url: /essays/
         <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
         <div>
           <h3><a href="{{ '/en/notes/03-verovo-deterministic-replay-with-unknowns/' | relative_url }}">Verovo: deterministic replay for AI charges, with the unknowns intact</a></h3>
-          <p>Decimal arithmetic, counting grain, content-addressed revisions, OCR integrity, and line-level buyer disposition.</p>
+          <p>Decimal math, content-addressed revisions, and keeping unknown lines visible instead of turning them into zero.</p>
         </div>
         <a class="post-arrow" href="{{ '/en/notes/03-verovo-deterministic-replay-with-unknowns/' | relative_url }}" aria-label="Read Verovo deterministic replay">↗</a>
       </article>
@@ -76,7 +76,7 @@ lang_switch_url: /essays/
         <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
         <div>
           <h3><a href="{{ '/en/notes/06-verovo-a-vendor-export-is-not-buyer-evidence/' | relative_url }}">Verovo: a vendor export is not buyer evidence</a></h3>
-          <p>Control domains, procedural provenance checks, outcome observer grades, canonical completion axes, and evidence-only handoffs.</p>
+          <p>Why a vendor's own CSV only tells one side of the story.</p>
         </div>
         <a class="post-arrow" href="{{ '/en/notes/06-verovo-a-vendor-export-is-not-buyer-evidence/' | relative_url }}" aria-label="Read Verovo control domains">↗</a>
       </article>
@@ -87,12 +87,12 @@ lang_switch_url: /essays/
 {% assign en_posts = site.posts | where: "lang", "en" %}
 <section class="archive shell" data-archive>
   <search class="archive-search">
-    <label for="archive-search-en">Search all English essays</label>
+    <label for="archive-search-en">Search all English posts</label>
     <input id="archive-search-en" type="search" placeholder="Search titles, summaries, or tags" autocomplete="off" data-archive-search>
-    <p aria-live="polite" data-archive-count>{{ en_posts.size }} essays</p>
+    <p aria-live="polite" data-archive-count>{{ en_posts.size }} posts</p>
   </search>
   <div class="archive-results">
     {% include archive-list.html posts=en_posts language="en" %}
   </div>
-  <p class="archive-empty" hidden data-archive-empty>No essays match. Try a shorter search or clear the field.</p>
+  <p class="archive-empty" hidden data-archive-empty>No posts match. Try a shorter search or clear the field.</p>
 </section>
