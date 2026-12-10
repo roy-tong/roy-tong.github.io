@@ -1,11 +1,13 @@
-# Roy.Tong — Writing and Open-source Projects
+# Roy Tong — Entrepreneur, Independent Researcher & Founder of OVO Lab
 
-> Roy.Tong studies how emerging technology becomes real products, systems, and markets. He builds OVO Lab, an open-source, agent-native product suite — Askovo (product research on real evidence), Growovo (authorized growth operations), Verovo (AI spend and value audits, formerly AgentMeasure), and Folovo (evidence-backed content production, early preview) — and runs the Agent Capability Economy research campaign: how software is discovered, chosen, invoked, metered, and paid for when software consumers shift from humans to agents. This index covers his public writing, products, and open-source projects. Content is analysis unless a page links to primary evidence.
+> Roy Tong is an entrepreneur and independent researcher studying how AI transforms work, professional capabilities, and business organizations. He is the founder of OVO Lab (https://roy-tong.github.io/ovo/), an independent research and product lab organized into two complementary pillars — OVO Lab Research (Agent Economics, Measurement & Governance at https://roy-tong.github.io/academic/) and OVO Lab Ventures (AI-native professional services: Verovo, Growovo, Askovo, Folovo early preview; plus Vidovo spatial cinematography engineering candidate) — backed by shared open engineering on GitHub (https://github.com/roy-tong). Research conclusions remain strictly independent of product marketing.
 
 ## Start Here
 
-- [Home](https://roy-tong.github.io/): Concise introduction, recent writing, open-source projects, and contact.
-- [GitHub @roy-tong](https://github.com/roy-tong): Profile README, product repositories, and the machine-readable agent-tools catalog.
+- [Roy Tong Home](https://roy-tong.github.io/): Personal brand — positioning, OVO Lab entry, selected work, writing, and career trajectory.
+- [OVO Lab Website](https://roy-tong.github.io/ovo/): Core institutional brand — Research, Ventures, and Open Engineering.
+- [OVO Lab Research](https://roy-tong.github.io/academic/): Agent Economics Research portal — working papers, AMSBench-R, benchmarks, open standards, and collaboration. ([English](https://roy-tong.github.io/en/academic/))
+- [GitHub @roy-tong](https://github.com/roy-tong): Public engineering archive, OVO Lab repositories, and machine-readable agent-tools catalog.
 - [Disclosure and Editorial Standards](https://roy-tong.github.io/disclosure/): Income sources, review red lines, date semantics (review date is when we tested, not the product's release date), the seven-element testing method, and AI-assistance notes. The preface to every review on this site.
 - [Content Index (JSON)](https://roy-tong.github.io/content-index.json): Machine-readable index of all posts with dates, tags, excerpts, and citation policy. Review-date semantics apply; products change after we test them.
 - [Research Material Library](https://roy-tong.github.io/knowledge/): Human entry point organized as research dossiers. Each dossier states its research question, current view, available materials, and missing evidence. Sources, dossiers, and public materials form the library; essays are optional downstream expressions.

@@ -8,6 +8,15 @@ permalink: /sitemap.xml
     <loc>{{ site.url }}{{ '/' | relative_url }}</loc>
   </url>
   <url>
+    <loc>{{ site.url }}{{ '/academic/' | relative_url }}</loc>
+  </url>
+  <url>
+    <loc>{{ site.url }}{{ '/en/academic/' | relative_url }}</loc>
+  </url>
+  <url>
+    <loc>{{ site.url }}{{ '/papers/agent-economics-research-agenda-2027/' | relative_url }}</loc>
+  </url>
+  <url>
     <loc>{{ site.url }}{{ '/about/' | relative_url }}</loc>
   </url>
   <url>

@@ -1,28 +1,32 @@
 ---
 layout: default
-title: 关于 Roy.Tong
+title: 关于 Roy Tong — 创业者与独立研究者
 permalink: /about/
-description: Roy.Tong 的产品经历、研究方法，以及围绕 Agent、具身智能、多模态交互与端侧 AI 的研究和项目。
+description: Roy Tong（仝夏瑞）的创业与产品经历、独立研究方向，以及创立 OVO Lab（Research 与 Ventures 双支柱）的长期思考。
 lang_switch_url: /en/about/
 ---
 
 <section class="page-intro shell reading-shell">
-  <h1>你好，我是 Roy。</h1>
-  <p class="page-deck">做产品，也做长期研究。</p>
+  <p class="eyebrow">FOUNDER · INDEPENDENT RESEARCHER · OVO LAB</p>
+  <h1>你好，我是 Roy Tong。</h1>
+  <p class="page-deck">创业者、独立研究者与 AI 产品构建者；<a href="https://roy-tong.github.io/ovo/">OVO Lab</a> 创立者。</p>
 </section>
 
 <section class="about-grid shell reading-shell">
   <aside class="about-aside" aria-label="关注方向">
-    <p class="about-name">Roy.Tong</p>
+    <p class="about-name">Roy Tong</p>
     <ul>
-      <li>Agent</li>
-      <li>具身智能</li>
-      <li>多模态交互</li>
-      <li>端侧 AI</li>
+      <li><a href="https://roy-tong.github.io/ovo/">OVO Lab ↗</a></li>
+      <li><a href="{{ '/academic/' | relative_url }}">OVO Lab Research →</a></li>
+      <li>Agent Economics</li>
+      <li>具身智能与空间影像</li>
+      <li>AI 产品与组织</li>
     </ul>
   </aside>
 
   <div class="prose about-copy">
+    <p>我是 Roy Tong，一名创业者与独立研究者。我关注 AI 如何改变生产方式、专业能力和商业组织，并通过 <a href="https://roy-tong.github.io/ovo/">OVO Lab</a> 持续开展研究、构建产品和验证真实价值。</p>
+
     <p>过去近十年，我做过金融科技、企业 AI 与数据产品，也做过消费软件、影像和智能硬件。行业一直在变，我处理的问题很相似：判断一项新技术能解决什么问题，找到值得投入的用户和场景，再把它做成团队能交付、业务能验证的产品。</p>
 
     <p>我先后在平安银行、百度、科大讯飞、字节跳动和大疆工作，也有几次创业经历。做过 API、平台和 SaaS，也做过面向普通用户的 AI 应用、影像软件与智能硬件。很多项目开始时只有一个技术机会或模糊需求，需要从用户研究、产品定义和团队协作一路推进到上线、使用与商业结果。</p>

@@ -1,0 +1,773 @@
+/* ==========================================================================
+   Roy Tong & OVO Lab Research — Shared Instrumental Futurism Layer
+   Harmonizes personal editorial pages & OVO Lab Research portal with ovo.css
+   ========================================================================== */
+
+:root {
+  --paper: var(--brand-mineral, #e8e9e2);
+  --paper-deep: var(--brand-mineral-2, #dddfd6);
+  --ink: var(--brand-obsidian, #0c0e0d);
+  --muted: var(--brand-titanium-ink, #515853);
+  --line: rgba(12, 14, 13, 0.16);
+  --accent: var(--brand-signal-ink, #b53d1b);
+  --accent-soft: var(--brand-phosphor, #c5ed70);
+  --forest: var(--brand-phosphor-ink, #345412);
+  --white: var(--brand-sheet, #f5f6f1);
+}
+
+:root[data-theme="dark"] {
+  --paper: #0c0e0d;
+  --paper-deep: #141816;
+  --ink: #e8e9e2;
+  --muted: #a6afa8;
+  --line: rgba(232, 233, 226, 0.14);
+  --accent: #ef714b;
+  --accent-soft: #c5ed70;
+  --forest: #c5ed70;
+  --white: #141816;
+}
+
+/* ---------- Brand Mark Upgrades ---------- */
+.brand-orbital {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  display: inline-block;
+}
+
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+/* ---------- OVO Lab Masthead (used on /academic/ & /papers/) ---------- */
+.site-header.is-ovo-context {
+  background: var(--brand-obsidian, #0c0e0d);
+  color: var(--brand-mineral, #e8e9e2);
+  border-bottom: 1px solid var(--brand-rule-dark, #2a312d);
+}
+
+.site-header.is-ovo-context .brand {
+  color: var(--brand-mineral, #e8e9e2);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.site-header.is-ovo-context .brand .brand-sub {
+  color: var(--brand-phosphor, #c5ed70);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  margin-left: 0.25rem;
+}
+
+.site-header.is-ovo-context .nav a {
+  color: #adb5af;
+}
+
+.site-header.is-ovo-context .nav a:hover,
+.site-header.is-ovo-context .nav a[aria-current="page"] {
+  color: var(--brand-mineral, #e8e9e2);
+  border-bottom: 2px solid var(--brand-phosphor, #c5ed70);
+}
+
+.site-header.is-ovo-context .nav a[aria-current="page"]::after {
+  display: none;
+}
+
+.site-header.is-ovo-context .nav-founder-link {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--brand-rule-dark, #2a312d);
+  border-radius: 3px;
+  color: #adb5af;
+}
+
+.site-header.is-ovo-context .nav-founder-link:hover {
+  border-color: var(--brand-phosphor, #c5ed70);
+  color: var(--brand-phosphor, #c5ed70);
+}
+
+.site-header.is-ovo-context .language-toggle,
+.site-header.is-ovo-context .theme-toggle,
+.site-header.is-ovo-context .menu-toggle {
+  color: var(--brand-mineral, #e8e9e2) !important;
+  border-color: var(--brand-rule-dark, #2a312d);
+}
+
+.site-header.is-ovo-context .language-toggle:hover,
+.site-header.is-ovo-context .theme-toggle:hover {
+  background: var(--brand-obsidian-3, #1c221f);
+  color: var(--brand-phosphor, #c5ed70) !important;
+  border-color: var(--brand-phosphor, #c5ed70);
+}
+
+/* ---------- Roy Tong Founder Homepage (Phase 3) ---------- */
+.founder-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  padding-block: clamp(3rem, 6vw, 5.2rem) clamp(2.5rem, 5vw, 4rem);
+  align-items: start;
+  border-bottom: 1px solid var(--line);
+}
+
+.founder-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+
+.founder-kicker .live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.founder-hero h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 4.4vw, 3.85rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.founder-role {
+  margin: 0.85rem 0 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.84rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.founder-statement {
+  max-width: 54ch;
+  margin: 1.35rem 0 0;
+  font-size: clamp(1.02rem, 1.25vw, 1.16rem);
+  line-height: 1.78;
+  color: var(--ink);
+}
+
+.founder-panel {
+  background: var(--brand-obsidian, #0c0e0d);
+  color: var(--brand-mineral, #e8e9e2);
+  border: 1px solid var(--brand-rule-dark, #2a312d);
+  border-top: 3px solid var(--brand-phosphor, #c5ed70);
+  border-radius: 4px;
+  padding: 1.4rem 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.founder-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--brand-rule-dark, #2a312d);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-phosphor, #c5ed70);
+}
+
+.founder-panel-rows {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.founder-panel-rows > div {
+  display: grid;
+  grid-template-columns: 6.4rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: baseline;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.founder-panel-rows dt {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #89918b;
+}
+
+.founder-panel-rows dd {
+  margin: 0;
+  color: #e8e9e2;
+}
+
+.founder-panel-rows dd a {
+  color: var(--brand-phosphor, #c5ed70);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.founder-panel-foot {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--brand-rule-dark, #2a312d);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.1rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+}
+
+.founder-panel-foot a {
+  color: #e8e9e2;
+  border-bottom: 1px solid rgba(197, 237, 112, 0.45);
+  padding-bottom: 2px;
+}
+
+.founder-panel-foot a:hover {
+  color: var(--brand-phosphor, #c5ed70);
+  border-bottom-color: var(--brand-phosphor, #c5ed70);
+}
+
+/* ---------- OVO Lab Institutional Spotlight on Personal Homepage ---------- */
+.ovo-spotlight-band {
+  padding-block: clamp(2.5rem, 4.5vw, 3.8rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.ovo-spotlight {
+  background: var(--brand-obsidian, #0c0e0d);
+  color: var(--brand-mineral, #e8e9e2);
+  border: 1px solid var(--brand-rule-dark, #2a312d);
+  border-radius: 4px;
+  padding: clamp(1.75rem, 3.5vw, 2.8rem);
+  display: grid;
+  gap: 1.6rem;
+}
+
+.ovo-spotlight-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 1.5rem 2.5rem;
+  align-items: end;
+}
+
+.ovo-spotlight-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-phosphor, #c5ed70);
+  margin-bottom: 0.8rem;
+}
+
+.ovo-spotlight h2 {
+  margin: 0;
+  font-size: clamp(1.75rem, 3vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  color: var(--brand-mineral, #e8e9e2);
+}
+
+.ovo-spotlight-top p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.72;
+  color: #adb5af;
+}
+
+.ovo-pillars-mini {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--brand-rule-dark, #2a312d);
+  border: 1px solid var(--brand-rule-dark, #2a312d);
+}
+
+.ovo-pillar-mini {
+  background: var(--brand-obsidian-2, #141816);
+  padding: 1.15rem 1.25rem;
+  display: grid;
+  gap: 0.45rem;
+  align-content: start;
+  transition: background 160ms ease;
+}
+
+.ovo-pillar-mini:hover {
+  background: var(--brand-obsidian-3, #1c221f);
+}
+
+.ovo-pillar-mini span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-phosphor, #c5ed70);
+}
+
+.ovo-pillar-mini strong {
+  font-size: 1.05rem;
+  color: #e8e9e2;
+}
+
+.ovo-pillar-mini p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.58;
+  color: #adb5af;
+}
+
+.ovo-spotlight-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.5rem;
+  align-items: center;
+}
+
+.btn-phosphor-solid {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--brand-phosphor, #c5ed70);
+  color: var(--brand-obsidian, #0c0e0d);
+  padding: 0.68rem 1.15rem;
+  border-radius: 3px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-phosphor-solid:hover {
+  background: #d7f594;
+  color: var(--brand-obsidian, #0c0e0d);
+}
+
+.ovo-link-light {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #e8e9e2;
+  border-bottom: 1px solid rgba(232, 233, 226, 0.4);
+  padding-bottom: 2px;
+}
+
+.ovo-link-light:hover {
+  color: var(--brand-phosphor, #c5ed70);
+  border-bottom-color: var(--brand-phosphor, #c5ed70);
+}
+
+/* ---------- Selected Work & Research Interests & Career ---------- */
+.work-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--ink);
+  border-left: 1px solid var(--line);
+}
+
+.work-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.4rem 1.45rem;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--white);
+  transition: background 160ms ease;
+}
+
+.work-cell:hover {
+  background: color-mix(in srgb, var(--forest) 6%, var(--white));
+}
+
+.work-cell-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+
+.work-cell h3 {
+  margin: 0.15rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.28;
+}
+
+.work-cell p {
+  margin: 0;
+  font-size: 0.87rem;
+  line-height: 1.68;
+  color: var(--muted);
+}
+
+.work-cell-link {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.interest-item {
+  padding: 1.35rem 1.4rem 1.4rem 0;
+  border-right: 1px solid var(--line);
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+}
+
+.interest-item:not(:first-child) {
+  padding-left: 1.4rem;
+}
+
+.interest-item:last-child {
+  border-right: 0;
+  padding-right: 0;
+}
+
+.interest-item span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+
+.interest-item h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.22rem;
+  line-height: 1.3;
+}
+
+.interest-item p {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.68;
+  color: var(--muted);
+}
+
+.career-band {
+  padding-block: 2.8rem;
+  border-top: 1px solid var(--line);
+}
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  border-top: 1px solid var(--ink);
+  padding-top: 1.35rem;
+}
+
+.career-step {
+  display: grid;
+  gap: 0.4rem;
+  align-content: start;
+}
+
+.career-step span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.career-step strong {
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+
+.career-step p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.62;
+  color: var(--muted);
+}
+
+/* ---------- OVO Lab Research Portal (/academic/) ---------- */
+.research-portal-hero {
+  background: var(--brand-obsidian, #0c0e0d);
+  color: var(--brand-mineral, #e8e9e2);
+  padding-block: clamp(2.8rem, 5.5vw, 4.6rem);
+  border-bottom: 1px solid var(--brand-rule-dark, #2a312d);
+  background-image:
+    linear-gradient(to right, rgba(137, 145, 139, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(137, 145, 139, 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.research-portal-kicker {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin: 0 0 1rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-phosphor, #c5ed70);
+}
+
+.research-portal-hero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4.6vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.06;
+  color: var(--brand-mineral, #e8e9e2);
+}
+
+.research-portal-deck {
+  max-width: 62ch;
+  margin: 1rem 0 0;
+  font-size: 1.04rem;
+  line-height: 1.72;
+  color: #cfd5ce;
+}
+
+.research-pi-bar {
+  margin-top: 1.5rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--brand-rule-dark, #2a312d);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.4rem;
+  align-items: center;
+  font-size: 0.86rem;
+  color: #adb5af;
+}
+
+.research-pi-bar strong {
+  color: var(--brand-mineral, #e8e9e2);
+}
+
+.research-pi-bar a {
+  color: var(--brand-phosphor, #c5ed70);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.research-jump-nav {
+  margin-top: 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.research-jump-nav a {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.72rem;
+  border: 1px solid var(--brand-rule-dark, #2a312d);
+  border-radius: 3px;
+  color: #cfd5ce;
+  background: var(--brand-obsidian-2, #141816);
+}
+
+.research-jump-nav a:hover {
+  border-color: var(--brand-phosphor, #c5ed70);
+  color: var(--brand-phosphor, #c5ed70);
+}
+
+.peer-review-notice {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  padding: 1.15rem 1.35rem;
+  margin-bottom: 1.8rem;
+  font-size: 0.9rem;
+  line-height: 1.72;
+  color: var(--ink);
+}
+
+.paper-ledger {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.paper-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--ink);
+  border-radius: 3px;
+  padding: 1.4rem 1.5rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.paper-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.paper-status-pill {
+  padding: 0.22rem 0.55rem;
+  border-radius: 2px;
+  background: var(--brand-obsidian, #0c0e0d);
+  color: var(--brand-phosphor, #c5ed70);
+  font-weight: 600;
+}
+
+.paper-status-pill.is-draft {
+  background: var(--paper-deep);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.paper-card h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.paper-card > p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.72;
+  color: var(--muted);
+}
+
+.paper-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem 1.2rem;
+  margin: 0.2rem 0 0;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--line);
+}
+
+.paper-meta-grid > div {
+  display: grid;
+  gap: 0.2rem;
+  align-content: start;
+}
+
+.paper-meta-grid dt {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--forest);
+  font-weight: 600;
+}
+
+.paper-meta-grid dd {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.pub-status-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+
+.pub-status-table th,
+.pub-status-table td {
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.pub-status-table th {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--paper-deep);
+}
+
+.integrity-callout {
+  background: var(--brand-obsidian, #0c0e0d);
+  color: var(--brand-mineral, #e8e9e2);
+  border-left: 4px solid var(--brand-phosphor, #c5ed70);
+  padding: 1.5rem 1.65rem;
+  border-radius: 3px;
+  margin-bottom: 2rem;
+}
+
+.integrity-callout h2,
+.integrity-callout strong {
+  color: var(--brand-mineral, #e8e9e2);
+}
+
+.integrity-callout p,
+.integrity-callout li {
+  color: #cfd5ce;
+}
+
+.integrity-callout .eyebrow {
+  color: var(--brand-phosphor, #c5ed70);
+}
+
+@media (max-width: 980px) {
+  .founder-hero,
+  .ovo-spotlight-top,
+  .ovo-pillars-mini,
+  .work-matrix,
+  .interests-grid,
+  .career-grid,
+  .paper-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-item,
+  .interest-item:not(:first-child) {
+    padding: 1.1rem 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+}

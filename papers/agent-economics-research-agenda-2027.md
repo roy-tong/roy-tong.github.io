@@ -1,15 +1,16 @@
 ---
 layout: default
+nav_context: ovo_lab
 lang: en
-title: "Toward an Independent Measurement Framework for Agent Economics (2027–2028)"
+title: "Toward an Independent Measurement Framework for Agent Economics (2027–2028) · OVO Lab Research"
 permalink: /papers/agent-economics-research-agenda-2027/
-description: "Two-page research agenda brief for Agent Economics Research (Roy Tong, Independent Researcher): working papers, benchmarks, reproducibility standards, and collaboration opportunities."
+description: "Two-page research agenda brief for OVO Lab Research (Roy Tong, Founder & Independent Researcher): working papers, benchmarks, reproducibility standards, and collaboration opportunities."
 ---
 
 <article class="shell reading-shell prose" style="padding-top: 2rem; padding-bottom: 4rem;">
-  <p class="eyebrow">RESEARCH AGENDA BRIEF · AGENT ECONOMICS RESEARCH · DECEMBER 2026</p>
+  <p class="eyebrow">OVO LAB / RESEARCH · RESEARCH AGENDA BRIEF · DECEMBER 2026</p>
   <h1>Toward an Independent Measurement Framework for Agent Economics</h1>
-  <p><strong>Author:</strong> Roy Tong, Independent Researcher (<a href="{{ '/en/academic/' | relative_url }}">Academic Hub</a> · <a href="https://github.com/roy-tong">GitHub</a>) · <strong>ORCID:</strong> <em>registration in progress</em></p>
+  <p><strong>Institution:</strong> <a href="{{ '/en/academic/' | relative_url }}">OVO Lab Research</a> (<a href="https://roy-tong.github.io/ovo/en.html">OVO Lab</a>) · <strong>Author:</strong> Roy Tong, Founder &amp; Independent Researcher (<a href="{{ '/en/' | relative_url }}">Personal Site</a> · <a href="https://github.com/roy-tong">GitHub</a>) · <strong>ORCID:</strong> <em>registration in progress</em></p>
 
   <h2>1. The Core Problem</h2>
   <p>When software consumers shift from humans to autonomous AI agents, two foundational economic assumptions break simultaneously:</p>
