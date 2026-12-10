@@ -1,7 +1,7 @@
 ---
-title: "Growovo：一个知道何时不发送的调度器"
+title: "Growovo：一个知道什么时候不该发的调度器"
 date: "2026-11-24 12:04:00 +0800"
-description: "Eligibility filters, stable action identity, UTC budgets, stale-draft pruning, adaptive ordering, and channel recovery."
+description: "资格过滤、稳定动作身份、UTC 预算控制、过期草稿清理与渠道恢复策略。"
 permalink: "/notes/05-growovo-a-scheduler-that-knows-when-not-to-send/"
 content_id: 05-growovo-a-scheduler-that-knows-when-not-to-send
 knowledge_topic: agent-systems

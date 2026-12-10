@@ -1,7 +1,7 @@
 ---
-title: "Growovo：一次执行是错误的目标"
+title: "Growovo：「恰好一次」执行是错的目标"
 date: "2026-11-24 12:03:00 +0800"
-description: "Approval fingerprints, capability derivation, attempt leases, durable ingress, and independent readback for authorized execution."
+description: "审批指纹、能力派生、尝试租约、持久化入站与独立回读：真实外发系统如何处理超时与未知状态。"
 permalink: "/notes/02-growovo-exactly-once-is-the-wrong-goal/"
 content_id: 02-growovo-exactly-once-is-the-wrong-goal
 knowledge_topic: agent-systems

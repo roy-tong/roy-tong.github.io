@@ -1,7 +1,7 @@
 ---
-title: "Verovo：人工智能指控的确定性重播，未知数完好无损"
+title: "Verovo：AI 费用的确定性重放——同时把未知项原样留下来"
 date: "2026-11-24 12:05:00 +0800"
-description: "Decimal arithmetic, counting grain, content-addressed revisions, OCR integrity, and line-level buyer disposition."
+description: "Decimal 精确计算、计数粒度、内容寻址修订、OCR 完整性与逐行买方处置。"
 permalink: "/notes/03-verovo-deterministic-replay-with-unknowns/"
 content_id: 03-verovo-deterministic-replay-with-unknowns
 knowledge_topic: agent-systems

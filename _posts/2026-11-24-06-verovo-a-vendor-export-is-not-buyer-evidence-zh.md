@@ -1,7 +1,7 @@
 ---
-title: "Verovo：供应商出口不是买家的证据"
+title: "Verovo：供应商导出的数据，不是买方的证据"
 date: "2026-11-24 12:06:00 +0800"
-description: "Control domains, procedural provenance checks, outcome observer grades, canonical completion axes, and evidence-only handoffs."
+description: "控制域分离、程序性溯源检查、结果观察者分级、规范完成轴与纯证据交接。"
 permalink: "/notes/06-verovo-a-vendor-export-is-not-buyer-evidence/"
 content_id: 06-verovo-a-vendor-export-is-not-buyer-evidence
 knowledge_topic: agent-systems

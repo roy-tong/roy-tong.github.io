@@ -18,34 +18,34 @@
   "library_action": "研究资料与知识库",
   "essays": [
    {
-    "topic": "现在在做",
-    "title": "一个人，一个 Agent，三个产品",
-    "description": "Askovo 做研究、Verovo 做核验、Growovo 做增长：三个角色跑同一条闭环，纪律写进代码而不是靠自觉。",
-    "url": "/notes/one-person-one-agent-three-products/"
+    "topic": "账单实证",
+    "title": "一条消息记三遍钱：拆完 110 个 AI 计费工具后，我看到的账单翻车实录",
+    "description": "翻完 110 个开源计费工具的解析器后，35 个确认命中的工具反复踩进五类错误，单是重复消息行就能把用量算高 2×–5×。",
+    "url": "/notes/one-message-three-charges/"
+   },
+   {
+    "topic": "产业总纲",
+    "title": "从智能助手到专业服务：AI 时代的软件价值重构",
+    "description": "九天写六版 BP，同期 L3 真实外部交付验收是 0 个——叙事跑在交付前面时，我们给自己加了 L1–L4 验收门和叙事文档税。",
+    "url": "/notes/from-assistants-to-professional-services/"
+   },
+   {
+    "topic": "需求案例",
+    "title": "从信息获取到产品决策：109,429 条评论如何改变一个硬件项目的研发顺序",
+    "description": "两年八个社区十万条去重评论里，软件品类提及只有 8 次、硬件超过 1,300 次；一手语料让研发顺序从专用硬件改道为先验证软件与导出。",
+    "url": "/notes/askovo-from-information-to-product-decisions/"
+   },
+   {
+    "topic": "负结果复盘",
+    "title": "当生产不再稀缺，增长为何成为新的瓶颈？——73 条推文、0 个新增 Star 的公开复盘",
+    "description": "10 小时 51 分钟发出 73+ 条推文和回复，换来 0 个新增 Star，却把平台静默吞帖和增长系统必须有「未定」态逼了出来。",
+    "url": "/notes/growovo-why-growth-is-the-bottleneck/"
    },
    {
     "topic": "具身智能",
-    "title": "摄影机器人正在爆发，但还没人回答：为什么相机一定要会走？",
-    "description": "四类产品在争夺四种不同需求；跟随感可能不需要移动底盘——至少在标准化场景里。",
-    "url": "/notes/camera-robots-why-must-walk/"
-   },
-   {
-    "topic": "市场研究",
-    "title": "我查了 13 家研究机构，还是找不到全球第 4 名运动相机品牌",
-    "description": "IDC 只给前三，同口径报告相差 3.3 倍——市场数字首先是口径问题。",
-    "url": "/notes/action-camera-no4-untraceable/"
-   },
-   {
-    "topic": "Agent",
-    "title": "当软件的消费者变成 Agent",
-    "description": "软件被发现、选择和使用的方式变了，计量也需要跟着改变。",
-    "url": "/notes/when-the-software-consumer-becomes-an-agent/"
-   },
-   {
-    "topic": "AI 产品",
-    "title": "AI Native 之后，产品的基本单位变了",
-    "description": "当意图、任务与结果成为核心，产品应该如何重新组织？",
-    "url": "/notes/ai-native-basic-unit/"
+    "title": "一疆落，万物生",
+    "description": "从 90 条线索收口到 63 家大疆系核心创业样本，看硬科技人才外溢如何长出下一批公司。",
+    "url": "/notes/dji-talent-whale-fall/"
    }
   ],
   "tracked_title": "正在跟踪的问题",
@@ -153,6 +153,12 @@
   "library_action": "Explore the research library",
   "essays": [
    {
+    "topic": "Billing audit",
+    "title": "Five Token-Accounting Bugs Across 110 Open-Source AI Cost Trackers",
+    "description": "A source-code audit of ~110 AI usage trackers: 35 confirmed tools hit five recurring parser bugs, with duplicate JSONL rows inflating totals 2×–5×.",
+    "url": "/en/notes/five-token-accounting-bugs-110-trackers/"
+   },
+   {
     "topic": "Now building",
     "title": "One Person, One AI Agent, Three Products",
     "description": "Askovo researches, Verovo verifies, Growovo grows: three roles on one loop, with the discipline written into code.",
@@ -165,22 +171,16 @@
     "url": "/en/notes/when-the-software-consumer-becomes-an-agent/"
    },
    {
-    "topic": "AI products",
-    "title": "After AI-Native: The Basic Unit of a Product Has Changed",
-    "description": "How products change when intent, tasks, and outcomes become central.",
-    "url": "/en/notes/ai-native-basic-unit/"
+    "topic": "Methodology",
+    "title": "I Checked 13 Research Firms and Still Could Not Find #4 in Action Cameras",
+    "description": "When market reports disagree by 3.3× on the same category, every market number starts as a definition problem.",
+    "url": "/en/notes/action-camera-no4-untraceable/"
    },
    {
     "topic": "Embodied AI",
-    "title": "Robots Give People New Bodies",
-    "description": "Looking at robots through the abilities and reach they give people.",
-    "url": "/en/notes/robots-give-people-new-bodies/"
-   },
-   {
-    "topic": "Organizations",
-    "title": "From Positional to Organizational Legitimacy",
-    "description": "How an appointed manager earns trust and builds cooperation.",
-    "url": "/en/notes/appointed-manager-organizational-legitimacy/"
+    "title": "Two Hundred Thousand Discussions Still Cannot Tell You Who Will Buy",
+    "description": "Why research labels are not customers — and how to keep corpus size from masquerading as demand proof.",
+    "url": "/en/notes/research-labels-arent-users/"
    }
   ],
   "tracked_title": "Questions I’m tracking",

@@ -1,96 +1,158 @@
 ---
 layout: default
-title: Essays
+title: 观点文章
 permalink: /essays/
-description: Roy.Tong 的长期观点文章：关于 AI、Agent、具身智能、交互、产品与商业化的判断。
+description: Roy Tong 的长期研究、账单实证、负结果复盘与系统工程文章：写下判断，也保留被证据推翻的过程。
 lang_switch_url: /en/essays/
 ---
 
 <section class="page-intro shell">
-  <p class="eyebrow">ESSAYS · INTERPRETATION</p>
-  <h1>观点文章</h1>
-  <p class="page-deck">Essays 回答「这些事实意味着什么」。不是新闻复述，而是我希望长期保留、可以被讨论和反驳的判断。</p>
+  <p class="eyebrow">WRITING · ARCHIVE &amp; SERIES</p>
+  <h1>全部文章与专题系列</h1>
+  <p class="page-deck">不写新闻复述。这里收的是实证审计、失败复盘、产业系列研究和代码级系统手记——先挑最值得读的三组专题，再按关键词检索全部归档。</p>
 </section>
-
 
 <section class="home-simple-section home-writing">
   <div class="shell">
-    <p class="eyebrow">OVO ENGINEERING SERIES</p>
-    <h2>Code-level product engineering</h2>
-    <p class="page-deck">Six deep dives into research transactions, recoverable execution, deterministic billing replay, evidence types, scheduler eligibility, and buyer control domains.</p>
+    <p class="eyebrow">SERIES 01 · 实证审计与负结果复盘</p>
+    <h2>先看这三篇：带公开链接和难看数字的现场实录</h2>
+    <p class="page-deck">每一篇都有可复核的公开仓库、原始样本量或线上实验记录，包含翻车和自我推翻。</p>
     <div class="archive-items">
-        <article class="archive-item">
-          <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
-          <div>
-            <h3><a href="{{ '/notes/01-askovo-a-research-database-needs-transactions/' | relative_url }}">Askovo: a research database needs transaction semantics</a> <span class="tag-lang">EN</span></h3>
-            <p>Evidence graphs, immutable decision records, request-scoped snapshots, and a deterministic response to contradiction.</p>
-          </div>
-          <a class="post-arrow" href="{{ '/notes/01-askovo-a-research-database-needs-transactions/' | relative_url }}" aria-label="Read Askovo: a research database needs transaction semantics">↗</a>
-        </article>
-        <article class="archive-item">
-          <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
-          <div>
-            <h3><a href="{{ '/notes/04-askovo-product-research-needs-a-type-system/' | relative_url }}">Askovo: product research needs a type system, not a confidence score</a> <span class="tag-lang">EN</span></h3>
-            <p>Orthogonal evidence qualification, structural transaction checks, conclusion gates, and hash-bound research handoffs.</p>
-          </div>
-          <a class="post-arrow" href="{{ '/notes/04-askovo-product-research-needs-a-type-system/' | relative_url }}" aria-label="Read Askovo: product research needs a type system, not a confidence score">↗</a>
-        </article>
-        <article class="archive-item">
-          <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
-          <div>
-            <h3><a href="{{ '/notes/02-growovo-exactly-once-is-the-wrong-goal/' | relative_url }}">Growovo: exactly-once execution is the wrong goal</a> <span class="tag-lang">EN</span></h3>
-            <p>Approval fingerprints, capability derivation, attempt leases, durable ingress, and independent readback for authorized execution.</p>
-          </div>
-          <a class="post-arrow" href="{{ '/notes/02-growovo-exactly-once-is-the-wrong-goal/' | relative_url }}" aria-label="Read Growovo: exactly-once execution is the wrong goal">↗</a>
-        </article>
-        <article class="archive-item">
-          <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
-          <div>
-            <h3><a href="{{ '/notes/05-growovo-a-scheduler-that-knows-when-not-to-send/' | relative_url }}">Growovo: a scheduler that knows when not to send</a> <span class="tag-lang">EN</span></h3>
-            <p>Eligibility filters, stable action identity, UTC budgets, stale-draft pruning, adaptive ordering, and channel recovery.</p>
-          </div>
-          <a class="post-arrow" href="{{ '/notes/05-growovo-a-scheduler-that-knows-when-not-to-send/' | relative_url }}" aria-label="Read Growovo: a scheduler that knows when not to send">↗</a>
-        </article>
-        <article class="archive-item">
-          <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
-          <div>
-            <h3><a href="{{ '/notes/03-verovo-deterministic-replay-with-unknowns/' | relative_url }}">Verovo: deterministic replay for AI charges, with the unknowns intact</a> <span class="tag-lang">EN</span></h3>
-            <p>Decimal arithmetic, counting grain, content-addressed revisions, OCR integrity, and line-level buyer disposition.</p>
-          </div>
-          <a class="post-arrow" href="{{ '/notes/03-verovo-deterministic-replay-with-unknowns/' | relative_url }}" aria-label="Read Verovo: deterministic replay for AI charges, with the unknowns intact">↗</a>
-        </article>
-        <article class="archive-item">
-          <time datetime="2026-11-24T12:00:00+08:00">Nov 24</time>
-          <div>
-            <h3><a href="{{ '/notes/06-verovo-a-vendor-export-is-not-buyer-evidence/' | relative_url }}">Verovo: a vendor export is not buyer evidence</a> <span class="tag-lang">EN</span></h3>
-            <p>Control domains, procedural provenance checks, outcome observer grades, canonical completion axes, and evidence-only handoffs.</p>
-          </div>
-          <a class="post-arrow" href="{{ '/notes/06-verovo-a-vendor-export-is-not-buyer-evidence/' | relative_url }}" aria-label="Read Verovo: a vendor export is not buyer evidence">↗</a>
-        </article>
+      <article class="archive-item">
+        <time datetime="2026-12-04T10:00:00+08:00">12-04</time>
+        <div>
+          <h3><a href="{{ '/notes/one-message-three-charges/' | relative_url }}">一条消息记三遍钱：拆完 110 个 AI 计费工具后，我看到的账单翻车实录</a></h3>
+          <p>翻完约 110 个开源计费工具后，反复出现的 5 类解析错误、上游合并 PR 实录，以及买方逐行复算的三条基本功。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/one-message-three-charges/' | relative_url }}" aria-label="阅读 一条消息记三遍钱">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-12-01T14:00:00+08:00">12-01</time>
+        <div>
+          <h3><a href="{{ '/notes/six-rounds-325-posts/' | relative_url }}">六轮 325 条：平台限流、广播与回复的实验记录</a></h3>
+          <p>连续六轮真实发帖实验记录：平台静默吞帖如何让返回码失效、广播触达与回复触达的差距，以及为什么砍掉刷量计划。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/six-rounds-325-posts/' | relative_url }}" aria-label="阅读 六轮 325 条">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-12-01T11:00:00+08:00">12-01</time>
+        <div>
+          <h3><a href="{{ '/notes/verovo-three-tables/' | relative_url }}">费用、交付、经济性：AI 验收为什么要拆成三张表</a></h3>
+          <p>为什么不能把账单核对、交付质量与商业 ROI 混成一个综合打分——拆成三张独立台账，才能让财务和工程各自说真话。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/verovo-three-tables/' | relative_url }}" aria-label="阅读 费用、交付、经济性">↗</a>
+      </article>
     </div>
   </div>
 </section>
 
 <section class="home-simple-section home-writing">
   <div class="shell">
-    <a class="home-featured-article" href="{{ '/notes/when-the-software-consumer-becomes-an-agent/' | relative_url }}">
-      <div class="home-featured-meta"><span>FLAGSHIP ESSAY</span></div>
-      <div class="home-featured-copy">
-        <h3>当软件的消费者变成 Agent</h3>
-        <p>旧计量链（安装、席位、页面访问）在 Agent 消费者面前失效；为什么 measurement 先于 payment。</p>
-      </div>
-      <span class="home-article-arrow" aria-hidden="true">↗</span>
-    </a>
+    <p class="eyebrow">SERIES 02 · OVO LAB 产业研究四部曲</p>
+    <h2>从智能助手到专业服务：四篇完整方法与边界说明</h2>
+    <p class="page-deck">分别从总纲、Askovo（109,429 条评论）、Growovo（73 条推文 0 Star）和 Verovo（66 条严格证据 + 50,000 条压测）讲清楚为什么做、做到了哪、哪些话还不能说。</p>
+    <div class="archive-items">
+      <article class="archive-item">
+        <time datetime="2026-11-29T10:00:00+08:00">11-29</time>
+        <div>
+          <h3><a href="{{ '/notes/from-assistants-to-professional-services/' | relative_url }}">总纲篇 · 从智能助手到专业服务：AI 时代的软件价值重构</a></h3>
+          <p>九天六版 BP 与 0 个 L3 真实交付验收的警钟，以及我们给自己设下的 L1–L4 验收门与叙事文档税。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/from-assistants-to-professional-services/' | relative_url }}" aria-label="阅读 从智能助手到专业服务">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-11-29T10:10:00+08:00">11-29</time>
+        <div>
+          <h3><a href="{{ '/notes/askovo-from-information-to-product-decisions/' | relative_url }}">Askovo 篇 · 从信息获取到产品决策：109,429 条评论如何改变硬件研发顺序</a></h3>
+          <p>为什么通用 Deep Research 替代不了研究执行、渠道采样与独立反证。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/askovo-from-information-to-product-decisions/' | relative_url }}" aria-label="阅读 Askovo 篇">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-11-29T10:20:00+08:00">11-29</time>
+        <div>
+          <h3><a href="{{ '/notes/growovo-why-growth-is-the-bottleneck/' | relative_url }}">Growovo 篇 · 当生产不再稀缺，增长为何成为瓶颈：73 条推文 0 新增 Star 复盘</a></h3>
+          <p>一次彻底失败的发布夜如何反向定义出执行结果的第三态「未定」与授权边界。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/growovo-why-growth-is-the-bottleneck/' | relative_url }}" aria-label="阅读 Growovo 篇">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-11-29T10:30:00+08:00">11-29</time>
+        <div>
+          <h3><a href="{{ '/notes/verovo-beyond-impressions-and-clicks/' | relative_url }}">Verovo 篇 · 超越曝光与点击：Agent 经济体系中的消费与价值度量</a></h3>
+          <p>从 1,949 条不满到 66 条严格证据，再到 50,000 条公开压力测试推翻自设主假设 H2。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/verovo-beyond-impressions-and-clicks/' | relative_url }}" aria-label="阅读 Verovo 篇">↗</a>
+      </article>
+    </div>
   </div>
 </section>
 
+<section class="home-simple-section home-writing">
+  <div class="shell">
+    <p class="eyebrow">SERIES 03 · 代码级工程手记（6 篇）</p>
+    <h2>把证据纪律写进数据库、调度器和计费引擎</h2>
+    <p class="page-deck">围绕研究事务、类型系统、幂等与回读、不发调度、确定性重放和买方控制域的六篇工程实现拆解。</p>
+    <div class="archive-items">
+      <article class="archive-item">
+        <time datetime="2026-11-24T12:01:00+08:00">11-24</time>
+        <div>
+          <h3><a href="{{ '/notes/01-askovo-a-research-database-needs-transactions/' | relative_url }}">Askovo：研究数据库需要事务语义</a></h3>
+          <p>证据图谱、不可变决策记录、请求级快照，以及面对反证时的确定性修订机制。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/01-askovo-a-research-database-needs-transactions/' | relative_url }}" aria-label="阅读 Askovo 事务语义">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-11-24T12:02:00+08:00">11-24</time>
+        <div>
+          <h3><a href="{{ '/notes/04-askovo-product-research-needs-a-type-system/' | relative_url }}">Askovo：产品研究需要一套类型系统，而不是信心分数</a></h3>
+          <p>正交证据资格检查、结构化事务校验、形式结论门与哈希绑定的研究交接。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/04-askovo-product-research-needs-a-type-system/' | relative_url }}" aria-label="阅读 Askovo 类型系统">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-11-24T12:03:00+08:00">11-24</time>
+        <div>
+          <h3><a href="{{ '/notes/02-growovo-exactly-once-is-the-wrong-goal/' | relative_url }}">Growovo：「恰好一次」执行是错的目标</a></h3>
+          <p>审批指纹、能力派生、尝试租约、持久化入站与独立回读：真实外发系统如何处理超时与未知状态。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/02-growovo-exactly-once-is-the-wrong-goal/' | relative_url }}" aria-label="阅读 Growovo 执行语义">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-11-24T12:04:00+08:00">11-24</time>
+        <div>
+          <h3><a href="{{ '/notes/05-growovo-a-scheduler-that-knows-when-not-to-send/' | relative_url }}">Growovo：一个知道什么时候不该发的调度器</a></h3>
+          <p>资格过滤、稳定动作身份、UTC 预算控制、过期草稿清理与渠道恢复策略。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/05-growovo-a-scheduler-that-knows-when-not-to-send/' | relative_url }}" aria-label="阅读 Growovo 调度器">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-11-24T12:05:00+08:00">11-24</time>
+        <div>
+          <h3><a href="{{ '/notes/03-verovo-deterministic-replay-with-unknowns/' | relative_url }}">Verovo：AI 费用的确定性重放——同时把未知项原样留下来</a></h3>
+          <p>Decimal 精确计算、计数粒度、内容寻址修订、OCR 完整性与逐行买方处置。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/03-verovo-deterministic-replay-with-unknowns/' | relative_url }}" aria-label="阅读 Verovo 确定性重放">↗</a>
+      </article>
+      <article class="archive-item">
+        <time datetime="2026-11-24T12:06:00+08:00">11-24</time>
+        <div>
+          <h3><a href="{{ '/notes/06-verovo-a-vendor-export-is-not-buyer-evidence/' | relative_url }}">Verovo：供应商导出的数据，不是买方的证据</a></h3>
+          <p>控制域分离、程序性溯源检查、结果观察者分级、规范完成轴与纯证据交接。</p>
+        </div>
+        <a class="post-arrow" href="{{ '/notes/06-verovo-a-vendor-export-is-not-buyer-evidence/' | relative_url }}" aria-label="阅读 Verovo 控制域">↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+{% assign zh_posts = site.posts | where_exp: "p", "p.lang != 'en'" %}
 <section class="archive shell" data-archive>
   <search class="archive-search">
-    <label for="archive-search-zh">搜索文章</label>
+    <label for="archive-search-zh">搜索全部中文文章</label>
     <input id="archive-search-zh" type="search" placeholder="输入标题、摘要或标签" autocomplete="off" data-archive-search>
-    <p aria-live="polite" data-archive-count>{{ site.posts.size }} 篇文章</p>
+    <p aria-live="polite" data-archive-count>{{ zh_posts.size }} 篇文章</p>
   </search>
-  {% assign zh_posts = site.posts | where_exp: "p", "p.lang != 'en'" %}
   <div class="archive-results">
     {% include archive-list.html posts=zh_posts language="zh" %}
   </div>

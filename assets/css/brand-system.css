@@ -753,6 +753,115 @@
   color: var(--brand-phosphor, #c5ed70);
 }
 
+/* ---------- Planned Reading Roadmap (4 Editorial Tracks) ---------- */
+.interest-evidence {
+  margin-top: 0.35rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  color: var(--accent);
+  line-height: 1.5;
+}
+
+.interest-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.35rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.74rem;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  width: fit-content;
+  padding-bottom: 2px;
+}
+
+.interest-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.reading-tracks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--ink);
+  border-left: 1px solid var(--line);
+}
+
+.track-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.4rem 1.45rem;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--white);
+}
+
+.track-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+
+.track-card h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.28rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.track-desc {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.62;
+  color: var(--muted);
+}
+
+.track-list {
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.track-list li {
+  border-bottom: 1px solid var(--line);
+}
+
+.track-list li:last-child {
+  border-bottom: 0;
+}
+
+.track-list a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.6rem;
+  align-items: baseline;
+  padding: 0.62rem 0;
+  font-size: 0.88rem;
+  line-height: 1.48;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.track-list a:hover {
+  color: var(--accent);
+}
+
+.track-list .track-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.66rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
 @media (max-width: 980px) {
   .founder-hero,
   .ovo-spotlight-top,
@@ -760,7 +869,8 @@
   .work-matrix,
   .interests-grid,
   .career-grid,
-  .paper-meta-grid {
+  .paper-meta-grid,
+  .reading-tracks {
     grid-template-columns: 1fr;
   }
 
