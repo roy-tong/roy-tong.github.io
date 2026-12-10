@@ -21,15 +21,15 @@ zh:
   ovo_nav:
     - { label: 概览, href: "https://roy-tong.github.io/ovo/" }
     - { label: 研究, href: /academic/, current: [/academic/, /en/academic/, /papers/agent-economics-research-agenda-2027/] }
-    - { label: 产品与服务, href: "https://roy-tong.github.io/ovo/#products" }
-    - { label: 开源工程, href: "https://roy-tong.github.io/ovo/#engineering" }
+    - { label: 产品与服务, href: "https://roy-tong.github.io/ovo/ventures.html" }
+    - { label: 开源工程, href: "https://roy-tong.github.io/ovo/engineering.html" }
     - { label: 手记, href: "https://roy-tong.github.io/ovo/journal.html" }
     - { label: 关于, href: "https://roy-tong.github.io/ovo/about.html" }
   footer_links:
     - { label: Roy Tong, href: / }
     - { label: OVO Lab, href: "https://roy-tong.github.io/ovo/" }
     - { label: OVO Lab Research, href: /academic/ }
-    - { label: Ventures, href: "https://roy-tong.github.io/ovo/#products" }
+    - { label: Ventures, href: "https://roy-tong.github.io/ovo/ventures.html" }
     - { label: 公开项目, href: /projects/ }
     - { label: 知识库, href: /knowledge/ }
     - { label: GitHub, href: "https://github.com/roy-tong", rel: me }
@@ -58,15 +58,15 @@ en:
   ovo_nav:
     - { label: Overview, href: "https://roy-tong.github.io/ovo/en.html" }
     - { label: Research, href: /en/academic/, current: [/academic/, /en/academic/, /papers/agent-economics-research-agenda-2027/] }
-    - { label: Ventures, href: "https://roy-tong.github.io/ovo/en.html#products" }
-    - { label: Engineering, href: "https://roy-tong.github.io/ovo/en.html#engineering" }
+    - { label: Ventures, href: "https://roy-tong.github.io/ovo/en-ventures.html" }
+    - { label: Engineering, href: "https://roy-tong.github.io/ovo/en-engineering.html" }
     - { label: Journal, href: "https://roy-tong.github.io/ovo/en-journal.html" }
     - { label: About, href: "https://roy-tong.github.io/ovo/en-about.html" }
   footer_links:
     - { label: Roy Tong, href: /en/ }
     - { label: OVO Lab, href: "https://roy-tong.github.io/ovo/en.html" }
     - { label: OVO Lab Research, href: /en/academic/ }
-    - { label: Ventures, href: "https://roy-tong.github.io/ovo/en.html#products" }
+    - { label: Ventures, href: "https://roy-tong.github.io/ovo/en-ventures.html" }
     - { label: Projects, href: /en/projects/ }
     - { label: Research library, href: /en/knowledge/ }
     - { label: GitHub, href: "https://github.com/roy-tong", rel: me }
