@@ -5,6 +5,10 @@
 {% if current_lang == 'en' or current_lang == 'en-US' %}
   {% assign is_english = true %}
 {% endif %}
+{% assign is_ovo_context = false %}
+{% if page.nav_context == 'ovo_lab' %}
+  {% assign is_ovo_context = true %}
+{% endif %}
 {% comment %}
   Language switch target: explicit lang_switch_url wins; otherwise posts pair
   automatically through matching content_id across zh/en editions.
@@ -33,23 +37,25 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f5f2">
+    <meta name="theme-color" content="{% if is_ovo_context %}#0c0e0d{% else %}#e8e9e2{% endif %}">
     <script>
       (function () {
         var theme;
         try { theme = localStorage.getItem('theme'); } catch (error) {}
         var dark = theme === 'dark' || (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-        document.querySelector('meta[name="theme-color"]').content = dark ? '#121513' : '#f4f5f2';
+        document.querySelector('meta[name="theme-color"]').content = dark ? '#0c0e0d' : '{% if is_ovo_context %}#0c0e0d{% else %}#e8e9e2{% endif %}';
       })();
     </script>
     <meta name="author" content="{{ site.author.name }}">
     {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
-    <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+    <link rel="icon" type="image/svg+xml" href="{% if is_ovo_context %}{{ '/assets/brand/orbital-mark.svg' | relative_url }}{% else %}{{ '/assets/favicon.svg' | relative_url }}{% endif %}">
+    <link rel="stylesheet" href="{{ '/assets/css/brand-tokens.css' | relative_url }}?v=20261210-1">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261109-1">
     <link rel="stylesheet" href="{{ '/assets/css/knowledge.css' | relative_url }}?v=20260901-v3">
     {% if page.portfolio_page %}<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=20261201-1">{% endif %}
     {% if page.book_page %}<link rel="stylesheet" href="{{ '/assets/css/book.css' | relative_url }}">{% endif %}
+    <link rel="stylesheet" href="{{ '/assets/css/brand-system.css' | relative_url }}?v=20261210-1">
     {% if lang_switch_url %}
       <link rel="alternate" hreflang="{{ current_lang }}" href="{{ page.url | absolute_url }}">
       {% if is_english %}
@@ -82,12 +88,19 @@
     {% if is_english %}{% assign ui = site.data.ui.en %}{% endif %}
     <a class="skip-link" href="#main">{{ ui.skip_link }}</a>
 
-    <header class="site-header">
+    <header class="site-header{% if is_ovo_context %} is-ovo-context{% endif %}">
       <div class="shell nav-wrap">
-        <a class="brand" href="{% if is_english %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{{ ui.back_home }}">
-          <span class="brand-mark">R</span>
-          <span>Roy.Tong</span>
-        </a>
+        {% if is_ovo_context %}
+          <a class="brand" href="{% if is_english %}https://roy-tong.github.io/ovo/en.html{% else %}https://roy-tong.github.io/ovo/{% endif %}" aria-label="OVO Lab">
+            <img class="brand-orbital" src="{{ '/assets/brand/orbital-mark.svg' | relative_url }}" alt="" aria-hidden="true" width="28" height="28">
+            <span>OVO LAB</span><span class="brand-sub">/ RESEARCH</span>
+          </a>
+        {% else %}
+          <a class="brand" href="{% if is_english %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{{ ui.back_home }}">
+            <span class="brand-mark">R</span>
+            <span>Roy Tong</span>
+          </a>
+        {% endif %}
 
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="{{ ui.open_navigation }}">
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -96,10 +109,27 @@
         </button>
 
         <nav class="nav" id="site-navigation" aria-label="{{ ui.main_navigation }}">
-          {% for item in ui.nav %}
-            <a href="{{ item.href | relative_url }}"{% if item.current_when == 'knowledge_page' and page.knowledge_page %} aria-current="page"{% endif %}{% if item.current contains page.url %} aria-current="page"{% endif %}{% if item.title %} title="{{ item.title }}"{% endif %}>{{ item.label }}</a>
-          {% endfor %}
+          {% if is_ovo_context %}
+            {% for item in ui.ovo_nav %}
+              {% if item.href contains '://' %}
+                <a href="{{ item.href }}"{% if item.current contains page.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+              {% else %}
+                <a href="{{ item.href | relative_url }}"{% if item.current contains page.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+              {% endif %}
+            {% endfor %}
+          {% else %}
+            {% for item in ui.nav %}
+              {% if item.href contains '://' %}
+                <a href="{{ item.href }}"{% if item.title %} title="{{ item.title }}"{% endif %}>{{ item.label }}</a>
+              {% else %}
+                <a href="{{ item.href | relative_url }}"{% if item.current_when == 'knowledge_page' and page.knowledge_page %} aria-current="page"{% endif %}{% if item.current contains page.url %} aria-current="page"{% endif %}{% if item.title %} title="{{ item.title }}"{% endif %}>{{ item.label }}</a>
+              {% endif %}
+            {% endfor %}
+          {% endif %}
           <div class="nav-tools">
+            {% if is_ovo_context %}
+              <a class="nav-founder-link" href="{% if is_english %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">Roy Tong ↗</a>
+            {% endif %}
             <a class="language-toggle" href="{% if lang_switch_url %}{{ lang_switch_url | relative_url }}{% elsif is_english %}{{ '/' | relative_url }}{% else %}{{ '/en/' | relative_url }}{% endif %}" hreflang="{% if is_english %}zh-CN{% else %}en{% endif %}" lang="{% if is_english %}zh-CN{% else %}en{% endif %}" data-language-switch data-target-language="{% if is_english %}zh-CN{% else %}en{% endif %}" aria-label="{% if is_english %}{{ ui.switch_to_chinese }}{% else %}{{ ui.view_in_english }}{% endif %}" title="{% if is_english %}{{ ui.switch_to_chinese }}{% else %}{{ ui.view_in_english }}{% endif %}">{% if is_english %}中文{% else %}EN{% endif %}</a>
             <button class="theme-toggle" type="button" aria-pressed="false" aria-label="{{ ui.switch_to_dark }}" title="{{ ui.switch_to_dark }}">
               <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -119,17 +149,21 @@
     <footer class="site-footer">
       <div class="shell footer-grid">
         <div>
-          <p class="footer-title">Roy.Tong</p>
+          <p class="footer-title">{% if is_ovo_context %}OVO Lab / Research{% else %}Roy Tong{% endif %}</p>
           <p>{{ ui.tagline }}</p>
         </div>
         <div class="footer-links">
           {% for item in ui.footer_links %}
-            <a href="{{ item.href | relative_url }}"{% if item.rel %} rel="{{ item.rel }}"{% endif %}>{{ item.label }}</a>
+            {% if item.href contains '://' %}
+              <a href="{{ item.href }}"{% if item.rel %} rel="{{ item.rel }}"{% endif %}>{{ item.label }}</a>
+            {% else %}
+              <a href="{{ item.href | relative_url }}"{% if item.rel %} rel="{{ item.rel }}"{% endif %}>{{ item.label }}</a>
+            {% endif %}
           {% endfor %}
         </div>
       </div>
       <div class="shell footer-bottom">
-        <span>© {{ 'now' | date: '%Y' }} Roy.Tong</span>
+        <span>© {{ 'now' | date: '%Y' }} {% if is_ovo_context %}OVO Lab · Founded by Roy Tong{% else %}Roy Tong{% endif %}</span>
         <span>{{ ui.footer_note }}</span>
       </div>
     </footer>

@@ -1,8 +1,6 @@
 # Bilingual UI strings for the site chrome (header, nav, footer) in
-# _layouts/default.html. One source of truth per language; the layout
-# never hardcodes zh/en text. `current` lists the page URLs that light
-# up aria-current for that nav item (zh and en URLs both count);
-# `current_when: knowledge_page` defers to a page front-matter flag.
+# _layouts/default.html. Supports both Personal (Roy Tong) and OVO Lab
+# Research (nav_context: ovo_lab) navigation bars under one design system.
 zh:
   skip_link: 跳到正文
   back_home: 返回首页
@@ -11,21 +9,32 @@ zh:
   switch_to_dark: 切换至深色模式
   switch_to_chinese: 切换至中文
   view_in_english: View in English
-  tagline: 研究 AI 如何变成产品、系统与商业。
-  footer_note: 记录事实，也保留判断被修正的过程。
+  tagline: 创业者、独立研究者与 AI 产品构建者；OVO Lab 创立者。
+  footer_note: Roy Tong（个人品牌）· OVO Lab（独立研究与产品实验室）。
   nav:
-    - { label: 文章, href: /essays/, current: [/essays/, /en/essays/] }
-    - { label: 知识库, href: /knowledge/, current_when: knowledge_page }
-    - { label: 项目, href: /projects/, current: [/projects/, /en/projects/] }
     - { label: 关于, href: /about/, current: [/about/, /en/about/] }
+    - { label: 写作, href: /essays/, current: [/essays/, /en/essays/] }
+    - { label: OVO Lab, href: "https://roy-tong.github.io/ovo/" }
+    - { label: 研究, href: /academic/, current: [/academic/, /en/academic/] }
+    - { label: GitHub, href: "https://github.com/roy-tong" }
     - { label: 联系, href: /support/, current: [/support/, /en/support/] }
+  ovo_nav:
+    - { label: 概览, href: "https://roy-tong.github.io/ovo/" }
+    - { label: 研究, href: /academic/, current: [/academic/, /en/academic/, /papers/agent-economics-research-agenda-2027/] }
+    - { label: 产品与服务, href: "https://roy-tong.github.io/ovo/#products" }
+    - { label: 开源工程, href: "https://roy-tong.github.io/ovo/#engineering" }
+    - { label: 手记, href: "https://roy-tong.github.io/ovo/journal.html" }
+    - { label: 关于, href: "https://roy-tong.github.io/ovo/about.html" }
   footer_links:
-    - { label: 学术研究, href: /academic/ }
+    - { label: Roy Tong, href: / }
+    - { label: OVO Lab, href: "https://roy-tong.github.io/ovo/" }
+    - { label: OVO Lab Research, href: /academic/ }
+    - { label: Ventures, href: "https://roy-tong.github.io/ovo/#products" }
+    - { label: 公开项目, href: /projects/ }
     - { label: 知识库, href: /knowledge/ }
-    - { label: 能力地图, href: /capability-index/ }
-    - { label: Verovo, href: "https://github.com/roy-tong/verovo" }
-    - { label: X / Twitter, href: "https://x.com/elliwoodtong", rel: me }
     - { label: GitHub, href: "https://github.com/roy-tong", rel: me }
+    - { label: X / Twitter, href: "https://x.com/elliwoodtong", rel: me }
+    - { label: Discord, href: "https://discord.gg/UqrM8MCXb" }
     - { label: 联系, href: /support/ }
     - { label: RSS, href: /feed.xml }
 
@@ -37,20 +46,31 @@ en:
   switch_to_dark: Switch to dark mode
   switch_to_chinese: 切换至中文
   view_in_english: View in English
-  tagline: How AI becomes products, systems and markets.
-  footer_note: Facts, judgment, experiments, and revision.
+  tagline: Entrepreneur, independent researcher & AI product builder; founder of OVO Lab.
+  footer_note: Roy Tong (Personal) · OVO Lab (Independent Research & Product Lab).
   nav:
-    - { label: Essays, href: /en/essays/, current: [/essays/, /en/essays/] }
-    - { label: Research, href: /en/knowledge/, current_when: knowledge_page }
-    - { label: Projects, href: /en/projects/, current: [/projects/, /en/projects/] }
     - { label: About, href: /en/about/, current: [/about/, /en/about/] }
+    - { label: Writing, href: /en/essays/, current: [/essays/, /en/essays/] }
+    - { label: OVO Lab, href: "https://roy-tong.github.io/ovo/en.html" }
+    - { label: Research, href: /en/academic/, current: [/academic/, /en/academic/] }
+    - { label: GitHub, href: "https://github.com/roy-tong" }
     - { label: Contact, href: /en/support/, current: [/support/, /en/support/] }
+  ovo_nav:
+    - { label: Overview, href: "https://roy-tong.github.io/ovo/en.html" }
+    - { label: Research, href: /en/academic/, current: [/academic/, /en/academic/, /papers/agent-economics-research-agenda-2027/] }
+    - { label: Ventures, href: "https://roy-tong.github.io/ovo/en.html#products" }
+    - { label: Engineering, href: "https://roy-tong.github.io/ovo/en.html#engineering" }
+    - { label: Journal, href: "https://roy-tong.github.io/ovo/en-journal.html" }
+    - { label: About, href: "https://roy-tong.github.io/ovo/en-about.html" }
   footer_links:
-    - { label: Academic Lab, href: /en/academic/ }
+    - { label: Roy Tong, href: /en/ }
+    - { label: OVO Lab, href: "https://roy-tong.github.io/ovo/en.html" }
+    - { label: OVO Lab Research, href: /en/academic/ }
+    - { label: Ventures, href: "https://roy-tong.github.io/ovo/en.html#products" }
+    - { label: Projects, href: /en/projects/ }
     - { label: Research library, href: /en/knowledge/ }
-    - { label: Capability Index, href: /en/capability-index/ }
-    - { label: Verovo, href: "https://github.com/roy-tong/verovo" }
-    - { label: X / Twitter, href: "https://x.com/elliwoodtong", rel: me }
     - { label: GitHub, href: "https://github.com/roy-tong", rel: me }
+    - { label: X / Twitter, href: "https://x.com/elliwoodtong", rel: me }
+    - { label: Discord, href: "https://discord.gg/UqrM8MCXb" }
     - { label: Contact, href: /en/support/ }
     - { label: RSS, href: /feed.xml }
