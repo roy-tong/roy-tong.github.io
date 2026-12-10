@@ -1,7 +1,7 @@
 ---
-title: "Askovo：产品研究需要一个类型系统，而不是一个信心分数"
+title: "Askovo：产品研究需要一套类型系统，而不是信心分数"
 date: "2026-11-24 12:02:00 +0800"
-description: "Orthogonal evidence qualification, structural transaction checks, conclusion gates, and hash-bound research handoffs."
+description: "正交证据资格检查、结构化事务校验、形式结论门与哈希绑定的研究交接。"
 permalink: "/notes/04-askovo-product-research-needs-a-type-system/"
 content_id: 04-askovo-product-research-needs-a-type-system
 knowledge_topic: product-research

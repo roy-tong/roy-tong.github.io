@@ -1,7 +1,7 @@
 ---
-title: "Askovo：研究数据库需要交易语义"
+title: "Askovo：研究数据库需要事务语义"
 date: "2026-11-24 12:01:00 +0800"
-description: "Evidence graphs, immutable decision records, request-scoped snapshots, and a deterministic response to contradiction."
+description: "证据图谱、不可变决策记录、请求级快照，以及面对反证时的确定性修订机制。"
 permalink: "/notes/01-askovo-a-research-database-needs-transactions/"
 content_id: 01-askovo-a-research-database-needs-transactions
 knowledge_topic: product-research
