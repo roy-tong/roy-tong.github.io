@@ -20,6 +20,7 @@ zh:
     - { label: 关于, href: /about/, current: [/about/, /en/about/] }
     - { label: 联系, href: /support/, current: [/support/, /en/support/] }
   footer_links:
+    - { label: 学术研究, href: /academic/ }
     - { label: 知识库, href: /knowledge/ }
     - { label: 能力地图, href: /capability-index/ }
     - { label: Verovo, href: "https://github.com/roy-tong/verovo" }
@@ -45,6 +46,7 @@ en:
     - { label: About, href: /en/about/, current: [/about/, /en/about/] }
     - { label: Contact, href: /en/support/, current: [/support/, /en/support/] }
   footer_links:
+    - { label: Academic Lab, href: /en/academic/ }
     - { label: Research library, href: /en/knowledge/ }
     - { label: Capability Index, href: /en/capability-index/ }
     - { label: Verovo, href: "https://github.com/roy-tong/verovo" }
