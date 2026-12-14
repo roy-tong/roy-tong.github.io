@@ -21,8 +21,17 @@ layout: default
     <div class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{% if is_en %}{{ page.date | date: '%b %-d, %Y' }}{% else %}{{ page.date | date: '%Y-%m-%d' }}{% endif %}</time>
       {% if page.reading_time %}<span>{{ page.reading_time }}{% if is_en %} min read{% else %} 分钟阅读{% endif %}</span>{% endif %}
-      {% if alternate_post %}{% assign alternate_url = alternate_post.url %}{% elsif is_en %}{% assign alternate_url = page.url | remove_first: '/en' %}{% else %}{% assign alternate_url = page.url | prepend: '/en' %}{% endif %}
+      {% if alternate_post %}
+        {% assign alternate_url = alternate_post.url %}
+      {% else %}
+        {% if is_en %}{% assign alternate_candidate = page.url | remove_first: '/en' %}{% else %}{% assign alternate_candidate = page.url | prepend: '/en' %}{% endif %}
+        {% assign alternate_candidate_post = site.posts | where: 'url', alternate_candidate | first %}
+        {% assign alternate_candidate_page = site.pages | where: 'url', alternate_candidate | first %}
+        {% if alternate_candidate_post or alternate_candidate_page %}{% assign alternate_url = alternate_candidate %}{% endif %}
+      {% endif %}
+      {% if alternate_url %}
       <a class="post-translation" href="{{ alternate_url | relative_url }}" hreflang="{% if is_en %}zh-CN{% else %}en{% endif %}">{% if is_en %}阅读中文版{% else %}Read in English{% endif %} →</a>
+      {% endif %}
       {% if page.tags %}
         <span class="post-tags">
           {% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | downcase | url_encode | replace: '+', '%20' }}">#{{ tag }}</a>{% endfor %}

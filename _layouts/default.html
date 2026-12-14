@@ -27,9 +27,14 @@
 {% endif %}
 {% unless lang_switch_url %}
   {% if is_english %}
-    {% assign lang_switch_url = page.url | remove_first: '/en' %}
+    {% assign lang_switch_candidate = page.url | remove_first: '/en' %}
   {% else %}
-    {% assign lang_switch_url = page.url | prepend: '/en' %}
+    {% assign lang_switch_candidate = page.url | prepend: '/en' %}
+  {% endif %}
+  {% assign lang_switch_post = site.posts | where: 'url', lang_switch_candidate | first %}
+  {% assign lang_switch_page = site.pages | where: 'url', lang_switch_candidate | first %}
+  {% if lang_switch_post or lang_switch_page %}
+    {% assign lang_switch_url = lang_switch_candidate %}
   {% endif %}
 {% endunless %}
 <!doctype html>
